@@ -1,0 +1,12 @@
+{
+  "slug": "bedah-3d",
+  "en": "Bedah 3D",
+  "cn": "剖切三维讲解",
+  "based_on": "tilt-shift",
+  "borrows": ["teardown", "isometric-picture-book"],
+  "size": "1080x1920",
+  "library_version": "439b98a",
+  "created": "2026-12-11",
+  "line": "Vertical 3D 'kok bisa?' explainers: realistic sunny homes, one unbroken camera, surfaces split open along an orange seam.",
+  "line_cn": "竖屏三维“为什么”讲解：写实明亮的家居场景，一镜到底，表面沿橙色缝线剖开。"
+}

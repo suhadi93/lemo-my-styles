@@ -1,0 +1,15 @@
+Bedah 3D — style demo "Lewat mana listriknya?"
+
+Code
+- three.js r170 (MIT) — https://threejs.org
+- Lemo-Opuscar core: core/lib.js, core/three/post.js, core/audio/sfx.py, core/audio/pluck.py, core/render/* (MIT) — https://github.com/lemomo-ai/lemo-opuscar
+  Techniques adapted from styles/tilt-shift (sky gradient dome, PMREM environment) under the same MIT licence.
+
+Font
+- Figtree (SIL Open Font License 1.1) — https://github.com/google/fonts/tree/main/ofl/figtree — fonts/Figtree.ttf, licence in fonts/Figtree-OFL.txt
+
+Sound
+- All music and sound effects are synthesised in code (Karplus–Strong / modal synthesis from core/audio/pluck.py, procedural foley in bedah_audio.py). No samples.
+
+Pictures
+- Everything is drawn in code (procedural textures). No images.
