@@ -151,7 +151,7 @@ function render(t) {
   // what-if: crack, steam blast, tank launches through the ceiling
   crackLine.visible = what && t < T.flash + .3; crackLine.scale.y = eo(seg(t, T.crack + .3, T.crack + 1));
   const bl = t - T.flash; const lt = t - (T.launch + .2);
-  steam.forEach(s => { const [a, b, d] = s.userData.r; const k = bl - a * .3; s.visible = what && k > 0; if (!s.visible) return; const g = eo(clamp(k / 1.6)); s.position.set((b - .5) * 3 * g, .3 + d * 1.6 * g + (lt > 0 ? lt * 3 * d : 0), (a - .5) * 2.4 * g); s.scale.setScalar(.2 + g * (.6 + b * .8)); s.material.opacity = .35 * (1 - seg(k, 3, 5)); });
+  steam.forEach(s => { const [a, b, d] = s.userData.r; const k = bl - a * .3; s.visible = what && k > 0; if (!s.visible) return; const g = eo(clamp(k / 1.6)); s.position.set((b - .5) * 3 * g, .3 + d * 1.6 * g + (lt > 0 ? lt * 3 * d : 0), (a - .5) * 2.4 * g); s.scale.setScalar(.2 + g * (.6 + b * .8)); s.material.opacity = .16 * (1 - seg(k, 1.8, 3.6)); });
   heater.position.set(shake, what && lt > 0 ? 2.5 * lt * lt + 1.0 * lt : 0, 0); heater.rotation.z = what && lt > 0 ? lt * .3 : 0;
   debris.forEach(d => { const u = lt - .25; d.visible = what && u > 0; if (!d.visible) return; const [vx, vy, vz] = d.userData.v; d.position.set(vx * u * .4, 2.5 + vy * u - 4.9 * u * u, vz * u * .4); d.rotation.set(d.userData.w[0] * u, d.userData.w[1] * u, d.userData.w[2] * u); });
   // the T&P valve pops, the jet runs down the discharge pipe; rust grows; the yearly lever test
