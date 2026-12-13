@@ -6,3 +6,7 @@ Resumable build: /home/user/long1/render_all.sh (skips finished parts; log in re
 - [ ] render parts (started 13:10 UTC, ~40 min/part)
 - [ ] concat + mux + verify
 - [ ] deliver + YouTube text
+
+## DONE (2026-12-13 18:56 UTC)
+- Render 8 part selesai, digabung -> Elevator_Cable_Snaps_1080p.mp4 (508.69 s, 1920x1080, -13.5 LUFS, tanpa frame hitam).
+- Terkirim ke user. Video (200 MB) tidak disimpan di git.
