@@ -12,4 +12,4 @@ Rebuild a film: see films/README.md, then `sh fNN/build.sh` (≈40 min on 4 CPUs
 | 02 | What Happens When You Flush | 56.4 s | DONE (out/02_flush_reels.mp4) |
 | 03 | The Outlet That Saves Your Life | 63.9 s | DONE (out/03_gfci_reels.mp4) |
 | 04 | Why Your Water Heater Can Explode | 60.9 s | SCENE |
-| 05 | The Silent Killer in Your Home | 65.6 s | SCENE |
+| 05 | The Silent Killer in Your Home | 65.6 s | DONE (out/05_carbon_monoxide_reels.mp4) |
