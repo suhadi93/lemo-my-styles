@@ -1,0 +1,479 @@
+1
+00:00:00,300 --> 00:00:02,590
+24 Juni 1982.
+
+2
+00:00:02,950 --> 00:00:03,820
+Malam hari.
+
+3
+00:00:04,210 --> 00:00:09,830
+Sebuah Boeing 747 terbang jelajah di ketinggian 37.000 kaki di atas Pulau Jawa, Indonesia.
+
+4
+00:00:10,360 --> 00:00:14,220
+Lalu, satu per satu, keempat mesinnya mati.
+
+5
+00:00:14,780 --> 00:00:20,070
+Sang kapten mengambil mikrofon dan mengucapkan salah satu kalimat paling tenang dalam sejarah penerbangan.
+
+6
+00:00:20,950 --> 00:00:23,630
+"Bapak dan Ibu sekalian, ini kapten Anda yang berbicara.
+
+7
+00:00:23,970 --> 00:00:25,910
+Kita mengalami sedikit masalah.
+
+8
+00:00:26,090 --> 00:00:27,570
+Keempat mesin telah mati."
+
+9
+00:00:28,220 --> 00:00:32,720
+263 orang, dalam gelap, tanpa mesin.
+
+10
+00:00:33,700 --> 00:00:35,920
+Sebagian besar dari kita membayangkan kelanjutannya seperti di film.
+
+11
+00:00:35,570 --> 00:00:38,540
+Pesawat menukik dan jatuh dari langit.
+
+12
+00:00:38,890 --> 00:00:40,370
+Tapi bukan itu yang terjadi.
+
+13
+00:00:40,380 --> 00:00:41,790
+Sama sekali tidak.
+
+14
+00:00:42,560 --> 00:00:47,860
+Hari ini, kita akan membelah sebuah jet menjadi dua dan mencari tahu apa yang sebenarnya terjadi saat mesinnya mati.
+
+15
+00:00:47,510 --> 00:00:52,530
+Dan di akhir video, kita akan kembali ke 747 itu dan mengetahui bagaimana akhirnya.
+
+16
+00:00:53,390 --> 00:00:55,470
+Ini hal pertama yang tidak diketahui kebanyakan orang.
+
+17
+00:00:55,790 --> 00:00:57,680
+Mesin tidak menahan pesawat tetap di udara.
+
+18
+00:00:57,720 --> 00:00:58,550
+Sayaplah yang melakukannya.
+
+19
+00:00:59,320 --> 00:01:03,220
+Saat sayap bergerak menembus udara, bentuknya mendorong udara ke bawah.
+
+20
+00:01:03,340 --> 00:01:05,290
+Dan udara mendorong sayap ke atas.
+
+21
+00:01:05,610 --> 00:01:06,750
+Itulah gaya angkat.
+
+22
+00:01:07,500 --> 00:01:13,200
+Mesin hanya punya satu tugas: mendorong pesawat ke depan, agar udara terus mengalir di atas sayap.
+
+23
+00:01:13,850 --> 00:01:17,140
+Jadi saat mesin mati, sayap tidak berhenti bekerja.
+
+24
+00:01:17,450 --> 00:01:19,940
+Pesawat hanya menukar ketinggian dengan kecepatan.
+
+25
+00:01:20,370 --> 00:01:23,290
+Hidungnya sedikit menunduk, dan pesawat melayang.
+
+26
+00:01:23,970 --> 00:01:24,790
+Seberapa jauh?
+
+27
+00:01:25,260 --> 00:01:27,560
+Pilot menyebutnya rasio luncur.
+
+28
+00:01:28,140 --> 00:01:32,890
+Pesawat modern bisa bergerak sekitar 15 kaki ke depan untuk setiap 1 kaki ketinggian yang turun.
+
+29
+00:01:33,580 --> 00:01:42,020
+Dari ketinggian jelajah sekitar 35.000 kaki, itu berarti sekitar 100 mil, kira-kira 160 kilometer, saat udara tenang.
+
+30
+00:01:42,810 --> 00:01:44,770
+Pada titik itu, pesawat tidak sedang jatuh.
+
+31
+00:01:44,860 --> 00:01:45,680
+Ia sedang terbang.
+
+32
+00:01:45,900 --> 00:01:47,550
+Hanya menurun perlahan.
+
+33
+00:01:48,470 --> 00:01:50,600
+Tapi pesawat bukan hanya sayap.
+
+34
+00:01:50,780 --> 00:01:54,160
+Pilot tetap perlu mengemudikannya dan melihat instrumen mereka.
+
+35
+00:01:54,100 --> 00:01:56,210
+Dan semua itu butuh listrik.
+
+36
+00:01:56,590 --> 00:01:59,650
+Biasanya, listrik itu berasal dari generator di mesin.
+
+37
+00:01:59,870 --> 00:02:02,190
+Lalu apa yang terjadi saat mesin mati?
+
+38
+00:02:02,540 --> 00:02:07,870
+Meski tidak ada bahan bakar yang terbakar, udara yang menerjang masuk membuat kipas besar di depan mesin tetap berputar.
+
+39
+00:02:07,980 --> 00:02:09,760
+Pilot menyebutnya windmilling.
+
+40
+00:02:09,840 --> 00:02:12,480
+Dan kadang itu cukup untuk membantu menyalakan mesin lagi.
+
+41
+00:02:12,870 --> 00:02:17,850
+Di bagian ekor, biasanya ada mesin kecil bernama APU, auxiliary power unit.
+
+42
+00:02:18,160 --> 00:02:22,250
+Biasanya dipakai di darat, tapi di udara ia juga bisa menghasilkan listrik.
+
+43
+00:02:22,760 --> 00:02:26,340
+Dan di banyak pesawat, ada satu trik lagi yang tersembunyi di perut pesawat.
+
+44
+00:02:26,590 --> 00:02:29,470
+Sebuah baling-baling kecil bernama ram air turbine.
+
+45
+00:02:29,800 --> 00:02:33,250
+Saat sumber listrik utama hilang, ia bisa turun ke arah angin.
+
+46
+00:02:33,500 --> 00:02:39,530
+Udara memutarnya, dan ia menghasilkan listrik secukupnya untuk hal-hal penting: kendali terbang dan instrumen utama.
+
+47
+00:02:39,690 --> 00:02:41,660
+Jadi kokpit tidak menjadi gelap.
+
+48
+00:02:41,910 --> 00:02:43,790
+Pesawat masih bisa diterbangkan.
+
+49
+00:02:44,650 --> 00:02:47,410
+15 Januari 2009.
+
+50
+00:02:47,590 --> 00:02:54,000
+Sebuah Airbus A320 lepas landas dari Bandara LaGuardia di New York, membawa 155 orang.
+
+51
+00:02:54,490 --> 00:03:00,200
+Sekitar dua menit kemudian, di ketinggian kurang dari 3.000 kaki, pesawat menabrak sekawanan angsa Kanada.
+
+52
+00:03:00,610 --> 00:03:02,570
+Kedua mesin menelan burung.
+
+53
+00:03:02,510 --> 00:03:04,850
+Keduanya kehilangan hampir seluruh daya dorongnya.
+
+54
+00:03:05,140 --> 00:03:10,200
+Kapten Chesley Sullenberger menyalakan APU, mengambil alih kendali, dan menimbang pilihannya.
+
+55
+00:03:10,560 --> 00:03:13,080
+Landasan di belakangnya terlalu jauh untuk dicapai dengan aman.
+
+56
+00:03:13,470 --> 00:03:15,390
+Jadi ia mengambil keputusan berani.
+
+57
+00:03:15,550 --> 00:03:18,200
+Ia meluncurkan pesawat ke Sungai Hudson.
+
+58
+00:03:18,750 --> 00:03:25,930
+Hanya tiga setengah menit setelah menabrak burung, pesawat mendarat di air, datar, dengan hidung terangkat, dan tetap utuh.
+
+59
+00:03:26,220 --> 00:03:28,070
+Dalam hitungan menit, kapal feri berdatangan.
+
+60
+00:03:28,160 --> 00:03:30,190
+Orang-orang berdiri di atas sayap, menunggu.
+
+61
+00:03:30,610 --> 00:03:33,200
+Semua 155 orang selamat.
+
+62
+00:03:34,060 --> 00:03:36,300
+Kadang, mesinnya tidak rusak.
+
+63
+00:03:36,170 --> 00:03:37,850
+Bahan bakarnya hanya habis.
+
+64
+00:03:38,350 --> 00:03:40,870
+23 Juli 1983.
+
+65
+00:03:41,380 --> 00:03:46,430
+Sebuah Boeing 767 baru milik Air Canada terbang dari Montreal ke Edmonton.
+
+66
+00:03:47,380 --> 00:03:52,450
+Kanada sedang beralih ke sistem metrik, dan jet baru ini mengukur bahan bakarnya dalam kilogram.
+
+67
+00:03:52,520 --> 00:03:55,830
+Tapi konversinya dihitung dengan faktor untuk pound.
+
+68
+00:03:56,010 --> 00:03:56,900
+Hasilnya?
+
+69
+00:03:56,990 --> 00:04:00,060
+Pesawat lepas landas dengan bahan bakar kurang dari separuh yang dibutuhkan.
+
+70
+00:04:00,630 --> 00:04:03,960
+Di ketinggian 41.000 kaki, kedua mesin mati.
+
+71
+00:04:04,660 --> 00:04:08,580
+Sang kapten, Robert Pearson, kebetulan seorang pilot pesawat layang berpengalaman.
+
+72
+00:04:08,730 --> 00:04:14,330
+Landasan terdekat yang bisa mereka capai ada di Gimli, bekas pangkalan angkatan udara yang kini sebagian dipakai sebagai arena balap.
+
+73
+00:04:15,070 --> 00:04:16,730
+Ia datang terlalu tinggi.
+
+74
+00:04:16,830 --> 00:04:19,900
+Jadi ia melakukan sesuatu yang biasanya hanya terlihat pada pesawat layang kecil.
+
+75
+00:04:20,050 --> 00:04:26,180
+Ia menyilangkan kendali dan memiringkan pesawat sedikit ke samping, agar udara memperlambatnya dan ketinggian turun dengan cepat.
+
+76
+00:04:26,600 --> 00:04:28,430
+Roda depan patah saat mendarat.
+
+77
+00:04:28,080 --> 00:04:31,140
+Tapi seluruh 69 orang di dalamnya selamat.
+
+78
+00:04:32,100 --> 00:04:34,210
+Lalu ada sang pemegang rekor.
+
+79
+00:04:34,490 --> 00:04:37,100
+24 Agustus 2001.
+
+80
+00:04:37,110 --> 00:04:44,540
+Sebuah Airbus A330 menyeberangi Atlantik, dari Toronto ke Lisbon, membawa 306 orang.
+
+81
+00:04:44,920 --> 00:04:47,510
+Sebuah pipa bahan bakar rusak saat perawatan.
+
+82
+00:04:47,420 --> 00:04:50,540
+Bahan bakar bocor, tinggi di atas samudra.
+
+83
+00:04:50,840 --> 00:04:52,270
+Satu mesin mati.
+
+84
+00:04:52,300 --> 00:04:53,810
+Lalu mesin yang lain.
+
+85
+00:04:54,240 --> 00:04:59,570
+Daratan terdekat adalah sebuah pulau kecil di Kepulauan Azores, sekitar 75 mil jauhnya.
+
+86
+00:04:59,920 --> 00:05:05,450
+Kapten Robert Piché meluncurkan jet itu selama sekitar 19 menit, dengan hanya lautan di bawahnya.
+
+87
+00:05:05,760 --> 00:05:11,000
+Ia tiba terlalu tinggi dan terlalu cepat, jadi ia berbelok lebar beberapa kali untuk membuang ketinggian.
+
+88
+00:05:11,150 --> 00:05:12,520
+Pendaratannya keras.
+
+89
+00:05:12,480 --> 00:05:13,750
+Ban-bannya pecah.
+
+90
+00:05:13,400 --> 00:05:16,500
+Tapi seluruh 306 orang selamat.
+
+91
+00:05:16,620 --> 00:05:20,220
+Ini salah satu luncuran terpanjang yang pernah dilakukan pesawat penumpang.
+
+92
+00:05:21,260 --> 00:05:24,740
+Sekarang, kembali ke 747 di atas Indonesia itu.
+
+93
+00:05:25,430 --> 00:05:29,940
+Malam itu, sebuah gunung bernama Galunggung, di Jawa Barat, sedang meletus.
+
+94
+00:05:30,250 --> 00:05:34,940
+Awan abunya tak terlihat dalam gelap, dan tidak muncul di radar cuaca.
+
+95
+00:05:35,410 --> 00:05:39,180
+Abu vulkanik terdiri dari serpihan kecil batu dan kaca.
+
+96
+00:05:39,550 --> 00:05:42,550
+Di dalam mesin jet, abu itu menjadi cukup panas untuk meleleh.
+
+97
+00:05:42,850 --> 00:05:47,480
+Lalu ia menempel di bagian yang panas, menyumbat aliran udara, dan apinya padam.
+
+98
+00:05:48,380 --> 00:05:52,430
+Kru berbalik menuju Jakarta dan terus mencoba menyalakan mesin.
+
+99
+00:05:52,750 --> 00:05:57,240
+Selama sekitar 13 menit, 747 itu melayang tanpa tenaga.
+
+100
+00:05:58,020 --> 00:06:04,930
+Tapi saat turun, keluar dari awan dan masuk ke udara yang lebih dingin, abu yang meleleh itu mendingin, mengeras, dan terlepas.
+
+101
+00:06:04,580 --> 00:06:09,330
+Di ketinggian sekitar 13.000 kaki, satu mesin hidup kembali.
+
+102
+00:06:09,520 --> 00:06:10,490
+Lalu satu lagi.
+
+103
+00:06:10,800 --> 00:06:11,850
+Lalu sisanya.
+
+104
+00:06:12,410 --> 00:06:15,050
+747 itu mendarat dengan selamat di Jakarta.
+
+105
+00:06:15,230 --> 00:06:16,690
+Semua orang selamat.
+
+106
+00:06:17,130 --> 00:06:23,790
+Dan karena kejadian seperti malam itu, dunia kini punya pusat khusus yang memantau abu vulkanik dan memperingatkan pilot.
+
+107
+00:06:24,650 --> 00:06:28,600
+Jadi, apa yang sebenarnya terjadi jika pesawat kehilangan kedua mesinnya?
+
+108
+00:06:28,800 --> 00:06:30,020
+Pesawat tidak jatuh.
+
+109
+00:06:30,100 --> 00:06:31,130
+Ia melayang.
+
+110
+00:06:31,330 --> 00:06:32,830
+Kendalinya tetap berfungsi.
+
+111
+00:06:32,850 --> 00:06:34,520
+Dan pilot punya rencana.
+
+112
+00:06:35,150 --> 00:06:40,910
+Mereka berlatih menghadapi mesin mati di simulator berulang kali, sampai langkah-langkahnya otomatis.
+
+113
+00:06:41,340 --> 00:06:44,360
+Dan kehilangan kedua mesin sekaligus sangat jarang terjadi.
+
+114
+00:06:44,580 --> 00:06:48,260
+Pesawat bermesin dua dirancang untuk tetap terbang dengan aman hanya dengan satu mesin.
+
+115
+00:06:48,770 --> 00:06:53,810
+Penerbangan jauh di atas samudra bahkan wajib tetap berada dalam jangkauan bandara dengan satu mesin.
+
+116
+00:06:54,460 --> 00:06:57,180
+Setiap kisah yang Anda dengar hari ini berakhir sama.
+
+117
+00:06:57,340 --> 00:07:01,950
+Bukan karena keberuntungan, tapi karena sayap, sistem cadangan, dan latihan.
+
+118
+00:07:02,460 --> 00:07:06,350
+Jadi lain kali Anda merasakan guncangan di ketinggian 35.000 kaki, ingatlah.
+
+119
+00:07:06,630 --> 00:07:10,450
+Bahkan saat semua mesin diam, pesawat Anda tetap terbang.
+
+120
+00:07:10,920 --> 00:07:15,480
+Kalau Anda ingin melihat apa yang tersembunyi di dalam mesin-mesin yang Anda percayai setiap hari, subscribe.

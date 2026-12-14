@@ -1,0 +1,144 @@
+BEDAH 3D — LONG 2 (English, YouTube long-form, about 9 minutes)
+"What Really Happens If a Plane Loses Both Engines"
+
+AI Studio: style "Friendly", same voice as long 1. Calm, curious, not dramatic.
+Record EACH chapter as its own file: 01.wav, 02.wav ... 08.wav
+(Do not read the chapter titles. Leave about half a second of silence at the start and end.)
+
+==================== 01 — The Silence (about 1 minute) ====================
+
+June twenty-fourth, nineteen eighty-two. Night. A Boeing 747 is cruising at thirty-seven thousand feet over Java, Indonesia.
+
+Then, one by one, all four engines stop.
+
+The captain picks up the microphone and says one of the calmest sentences in aviation history.
+
+"Ladies and gentlemen, this is your captain speaking. We have a small problem. All four engines have stopped."
+
+Two hundred and sixty-three people, in the dark, with no engines.
+
+Most of us imagine the next part like a movie. The plane tips forward and falls out of the sky.
+
+But that's not what happens. Not even close.
+
+Today, we're going to cut a jet in half and find out what really happens when the engines go quiet. And at the end, we'll come back to that 747, and find out how it ended.
+
+==================== 02 — Every Airliner Is a Glider (about 1 minute 15) ====================
+
+Here's the first thing most people don't know. Engines don't hold a plane up. Wings do.
+
+As the wing moves through the air, its shape pushes air downward. And the air pushes the wing up. That's lift.
+
+The engines only have one job: to push the plane forward, so air keeps flowing over the wings.
+
+So when the engines stop, the wings don't stop working. The plane simply trades height for speed. It tips its nose slightly down, and it glides.
+
+How far? Pilots call it the glide ratio. A modern airliner can travel roughly fifteen feet forward for every foot it drops.
+
+From a cruising height of about thirty-five thousand feet, that works out to roughly one hundred miles, about one hundred and sixty kilometers, in calm air.
+
+At that point, the plane isn't falling. It's flying. Just slowly downhill.
+
+==================== 03 — What Still Works (about 1 minute 15) ====================
+
+But a plane is more than wings. The pilots still need to steer it, and see their instruments. And all of that needs power.
+
+Normally, that power comes from generators on the engines. So what happens when the engines stop?
+
+Even with no fuel burning, the air rushing in keeps the big fan at the front of the engine spinning. Pilots call this windmilling. And sometimes it's enough to help restart the engine.
+
+In the tail, there's often a small engine called the A P U, the auxiliary power unit. It's normally used on the ground, but in the air it can make electricity too.
+
+And on many airliners, there's one more trick hidden in the belly. A little propeller called the ram air turbine.
+
+When the main power is lost, it can swing down into the wind. The air spins it, and it makes just enough power for the essentials: the flight controls, and the key instruments.
+
+So the cockpit doesn't go dark. The plane can still be flown.
+
+==================== 04 — Miracle on the Hudson (about 1 minute 15) ====================
+
+January fifteenth, two thousand nine. An Airbus A three twenty takes off from LaGuardia Airport in New York, with one hundred and fifty-five people on board.
+
+About two minutes later, at less than three thousand feet, it flies into a flock of Canada geese.
+
+Both engines swallow birds. Both lose almost all their thrust.
+
+Captain Chesley Sullenberger starts the A P U, takes control, and checks his options. The runways behind him are too far to reach safely.
+
+So he makes a bold decision. He glides the plane onto the Hudson River.
+
+Just three and a half minutes after hitting the birds, the plane touches down on the water, level, with the nose up, and stays in one piece.
+
+Within minutes, ferries arrive. People stand on the wings, waiting.
+
+All one hundred and fifty-five survived.
+
+==================== 05 — The Gimli Glider (about 1 minute 15) ====================
+
+Sometimes, the engines don't fail. They simply run out of fuel.
+
+July twenty-third, nineteen eighty-three. A brand new Boeing 767 of Air Canada is flying from Montreal to Edmonton.
+
+Canada was switching to the metric system, and this new jet measured its fuel in kilograms. But a conversion was done with the factor for pounds.
+
+The result? The plane took off with less than half the fuel it needed.
+
+At forty-one thousand feet, both engines went quiet.
+
+The captain, Robert Pearson, happened to be an experienced glider pilot. The nearest runway they could reach was at Gimli, an old air force base, now partly used as a race track.
+
+He was coming in too high. So he did something you'd normally see in a small glider. He crossed the controls and turned the plane slightly sideways, to let the air slow it down and lose height fast.
+
+The nose wheel collapsed on landing. But all sixty-nine people on board walked away.
+
+==================== 06 — The Longest Glide (about 1 minute) ====================
+
+And then there's the record holder.
+
+August twenty-fourth, two thousand one. An Airbus A three thirty is crossing the Atlantic, from Toronto to Lisbon, with three hundred and six people on board.
+
+A fuel line had been damaged during maintenance. Fuel was leaking out, high over the ocean.
+
+One engine stopped. Then the other.
+
+The nearest land was a small island in the Azores, about seventy-five miles away.
+
+Captain Robert Piché glided the jet for about nineteen minutes, with nothing but water below. He arrived too high and too fast, so he made a series of wide turns to burn off height.
+
+The landing was hard. Tires burst. But all three hundred and six people survived.
+
+It's one of the longest glides ever flown by a passenger jet.
+
+==================== 07 — Back to Java (about 1 minute 15) ====================
+
+Now, back to that 747 over Indonesia.
+
+That night, a volcano called Mount Galunggung, in West Java, was erupting. Its ash cloud was invisible in the dark, and it didn't show up on the weather radar.
+
+Volcanic ash is made of tiny bits of rock and glass. Inside a jet engine, it gets hot enough to melt. Then it sticks to the hot parts, chokes the airflow, and the fire goes out.
+
+The crew turned back toward Jakarta, and kept trying to restart the engines. For around thirteen minutes, the 747 glided with no power.
+
+But as it came down, out of the cloud and into colder air, the melted ash cooled, hardened and broke away.
+
+At about thirteen thousand feet, one engine came back to life. Then another. And then the rest.
+
+The 747 landed safely in Jakarta. Everyone survived.
+
+And because of nights like this one, the world now has special centers that track volcanic ash and warn pilots.
+
+==================== 08 — Why You Can Relax (about 1 minute) ====================
+
+So, what really happens if a plane loses both engines?
+
+It doesn't fall. It glides. The controls still work. And the pilots have a plan.
+
+They practice engine failures in simulators again and again, so the steps are automatic.
+
+And losing both engines at once is extremely rare. A twin engine airliner is built to keep flying safely on just one. Long flights over the ocean even have to stay within reach of an airport on a single engine.
+
+Every story you heard today had the same ending. Not because of luck, but because of wings, backup systems, and training.
+
+So next time you feel a bump at thirty-five thousand feet, remember. Even with every engine silent, your plane is still flying.
+
+If you want to see what's hidden inside the machines you trust every day, subscribe.

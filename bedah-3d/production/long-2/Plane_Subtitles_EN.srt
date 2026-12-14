@@ -1,0 +1,479 @@
+1
+00:00:00,300 --> 00:00:02,590
+June twenty-fourth, nineteen eighty-two.
+
+2
+00:00:02,950 --> 00:00:03,820
+Night.
+
+3
+00:00:04,210 --> 00:00:09,830
+A Boeing 747 is cruising at thirty-seven thousand feet over Java, Indonesia.
+
+4
+00:00:10,360 --> 00:00:14,220
+Then, one by one, all four engines stop.
+
+5
+00:00:14,780 --> 00:00:20,070
+The captain picks up the microphone and says one of the calmest sentences in aviation history.
+
+6
+00:00:20,950 --> 00:00:23,630
+"Ladies and gentlemen, this is your captain speaking.
+
+7
+00:00:23,970 --> 00:00:25,910
+We have a small problem.
+
+8
+00:00:26,090 --> 00:00:27,570
+All four engines have stopped."
+
+9
+00:00:28,220 --> 00:00:32,720
+Two hundred and sixty-three people, in the dark, with no engines.
+
+10
+00:00:33,700 --> 00:00:35,920
+Most of us imagine the next part like a movie.
+
+11
+00:00:35,570 --> 00:00:38,540
+The plane tips forward and falls out of the sky.
+
+12
+00:00:38,890 --> 00:00:40,370
+But that's not what happens.
+
+13
+00:00:40,380 --> 00:00:41,790
+Not even close.
+
+14
+00:00:42,560 --> 00:00:47,860
+Today, we're going to cut a jet in half and find out what really happens when the engines go quiet.
+
+15
+00:00:47,510 --> 00:00:52,530
+And at the end, we'll come back to that 747, and find out how it ended.
+
+16
+00:00:53,390 --> 00:00:55,470
+Here's the first thing most people don't know.
+
+17
+00:00:55,790 --> 00:00:57,680
+Engines don't hold a plane up.
+
+18
+00:00:57,720 --> 00:00:58,550
+Wings do.
+
+19
+00:00:59,320 --> 00:01:03,220
+As the wing moves through the air, its shape pushes air downward.
+
+20
+00:01:03,340 --> 00:01:05,290
+And the air pushes the wing up.
+
+21
+00:01:05,610 --> 00:01:06,750
+That's lift.
+
+22
+00:01:07,500 --> 00:01:13,200
+The engines only have one job: to push the plane forward, so air keeps flowing over the wings.
+
+23
+00:01:13,850 --> 00:01:17,140
+So when the engines stop, the wings don't stop working.
+
+24
+00:01:17,450 --> 00:01:19,940
+The plane simply trades height for speed.
+
+25
+00:01:20,370 --> 00:01:23,290
+It tips its nose slightly down, and it glides.
+
+26
+00:01:23,970 --> 00:01:24,790
+How far?
+
+27
+00:01:25,260 --> 00:01:27,560
+Pilots call it the glide ratio.
+
+28
+00:01:28,140 --> 00:01:32,890
+A modern airliner can travel roughly fifteen feet forward for every foot it drops.
+
+29
+00:01:33,580 --> 00:01:42,020
+From a cruising height of about thirty-five thousand feet, that works out to roughly one hundred miles, about one hundred and sixty kilometers, in calm air.
+
+30
+00:01:42,810 --> 00:01:44,770
+At that point, the plane isn't falling.
+
+31
+00:01:44,860 --> 00:01:45,680
+It's flying.
+
+32
+00:01:45,900 --> 00:01:47,550
+Just slowly downhill.
+
+33
+00:01:48,470 --> 00:01:50,600
+But a plane is more than wings.
+
+34
+00:01:50,780 --> 00:01:54,160
+The pilots still need to steer it, and see their instruments.
+
+35
+00:01:54,100 --> 00:01:56,210
+And all of that needs power.
+
+36
+00:01:56,590 --> 00:01:59,650
+Normally, that power comes from generators on the engines.
+
+37
+00:01:59,870 --> 00:02:02,190
+So what happens when the engines stop?
+
+38
+00:02:02,540 --> 00:02:07,870
+Even with no fuel burning, the air rushing in keeps the big fan at the front of the engine spinning.
+
+39
+00:02:07,980 --> 00:02:09,760
+Pilots call this windmilling.
+
+40
+00:02:09,840 --> 00:02:12,480
+And sometimes it's enough to help restart the engine.
+
+41
+00:02:12,870 --> 00:02:17,850
+In the tail, there's often a small engine called the APU, the auxiliary power unit.
+
+42
+00:02:18,160 --> 00:02:22,250
+It's normally used on the ground, but in the air it can make electricity too.
+
+43
+00:02:22,760 --> 00:02:26,340
+And on many airliners, there's one more trick hidden in the belly.
+
+44
+00:02:26,590 --> 00:02:29,470
+A little propeller called the ram air turbine.
+
+45
+00:02:29,800 --> 00:02:33,250
+When the main power is lost, it can swing down into the wind.
+
+46
+00:02:33,500 --> 00:02:39,530
+The air spins it, and it makes just enough power for the essentials: the flight controls, and the key instruments.
+
+47
+00:02:39,690 --> 00:02:41,660
+So the cockpit doesn't go dark.
+
+48
+00:02:41,910 --> 00:02:43,790
+The plane can still be flown.
+
+49
+00:02:44,650 --> 00:02:47,410
+January fifteenth, two thousand nine.
+
+50
+00:02:47,590 --> 00:02:54,000
+An Airbus A three twenty takes off from LaGuardia Airport in New York, with one hundred and fifty-five people on board.
+
+51
+00:02:54,490 --> 00:03:00,200
+About two minutes later, at less than three thousand feet, it flies into a flock of Canada geese.
+
+52
+00:03:00,610 --> 00:03:02,570
+Both engines swallow birds.
+
+53
+00:03:02,510 --> 00:03:04,850
+Both lose almost all their thrust.
+
+54
+00:03:05,140 --> 00:03:10,200
+Captain Chesley Sullenberger starts the APU, takes control, and checks his options.
+
+55
+00:03:10,560 --> 00:03:13,080
+The runways behind him are too far to reach safely.
+
+56
+00:03:13,470 --> 00:03:15,390
+So he makes a bold decision.
+
+57
+00:03:15,550 --> 00:03:18,200
+He glides the plane onto the Hudson River.
+
+58
+00:03:18,750 --> 00:03:25,930
+Just three and a half minutes after hitting the birds, the plane touches down on the water, level, with the nose up, and stays in one piece.
+
+59
+00:03:26,220 --> 00:03:28,070
+Within minutes, ferries arrive.
+
+60
+00:03:28,160 --> 00:03:30,190
+People stand on the wings, waiting.
+
+61
+00:03:30,610 --> 00:03:33,200
+All one hundred and fifty-five survived.
+
+62
+00:03:34,060 --> 00:03:36,300
+Sometimes, the engines don't fail.
+
+63
+00:03:36,170 --> 00:03:37,850
+They simply run out of fuel.
+
+64
+00:03:38,350 --> 00:03:40,870
+July twenty-third, nineteen eighty-three.
+
+65
+00:03:41,380 --> 00:03:46,430
+A brand new Boeing 767 of Air Canada is flying from Montreal to Edmonton.
+
+66
+00:03:47,380 --> 00:03:52,450
+Canada was switching to the metric system, and this new jet measured its fuel in kilograms.
+
+67
+00:03:52,520 --> 00:03:55,830
+But a conversion was done with the factor for pounds.
+
+68
+00:03:56,010 --> 00:03:56,900
+The result?
+
+69
+00:03:56,990 --> 00:04:00,060
+The plane took off with less than half the fuel it needed.
+
+70
+00:04:00,630 --> 00:04:03,960
+At forty-one thousand feet, both engines went quiet.
+
+71
+00:04:04,660 --> 00:04:08,580
+The captain, Robert Pearson, happened to be an experienced glider pilot.
+
+72
+00:04:08,730 --> 00:04:14,330
+The nearest runway they could reach was at Gimli, an old air force base, now partly used as a race track.
+
+73
+00:04:15,070 --> 00:04:16,730
+He was coming in too high.
+
+74
+00:04:16,830 --> 00:04:19,900
+So he did something you'd normally see in a small glider.
+
+75
+00:04:20,050 --> 00:04:26,180
+He crossed the controls and turned the plane slightly sideways, to let the air slow it down and lose height fast.
+
+76
+00:04:26,600 --> 00:04:28,430
+The nose wheel collapsed on landing.
+
+77
+00:04:28,080 --> 00:04:31,140
+But all sixty-nine people on board walked away.
+
+78
+00:04:32,100 --> 00:04:34,210
+And then there's the record holder.
+
+79
+00:04:34,490 --> 00:04:37,100
+August twenty-fourth, two thousand one.
+
+80
+00:04:37,110 --> 00:04:44,540
+An Airbus A three thirty is crossing the Atlantic, from Toronto to Lisbon, with three hundred and six people on board.
+
+81
+00:04:44,920 --> 00:04:47,510
+A fuel line had been damaged during maintenance.
+
+82
+00:04:47,420 --> 00:04:50,540
+Fuel was leaking out, high over the ocean.
+
+83
+00:04:50,840 --> 00:04:52,270
+One engine stopped.
+
+84
+00:04:52,300 --> 00:04:53,810
+Then the other.
+
+85
+00:04:54,240 --> 00:04:59,570
+The nearest land was a small island in the Azores, about seventy-five miles away.
+
+86
+00:04:59,920 --> 00:05:05,450
+Captain Robert Piché glided the jet for about nineteen minutes, with nothing but water below.
+
+87
+00:05:05,760 --> 00:05:11,000
+He arrived too high and too fast, so he made a series of wide turns to burn off height.
+
+88
+00:05:11,150 --> 00:05:12,520
+The landing was hard.
+
+89
+00:05:12,480 --> 00:05:13,750
+Tires burst.
+
+90
+00:05:13,400 --> 00:05:16,500
+But all three hundred and six people survived.
+
+91
+00:05:16,620 --> 00:05:20,220
+It's one of the longest glides ever flown by a passenger jet.
+
+92
+00:05:21,260 --> 00:05:24,740
+Now, back to that 747 over Indonesia.
+
+93
+00:05:25,430 --> 00:05:29,940
+That night, a volcano called Mount Galunggung, in West Java, was erupting.
+
+94
+00:05:30,250 --> 00:05:34,940
+Its ash cloud was invisible in the dark, and it didn't show up on the weather radar.
+
+95
+00:05:35,410 --> 00:05:39,180
+Volcanic ash is made of tiny bits of rock and glass.
+
+96
+00:05:39,550 --> 00:05:42,550
+Inside a jet engine, it gets hot enough to melt.
+
+97
+00:05:42,850 --> 00:05:47,480
+Then it sticks to the hot parts, chokes the airflow, and the fire goes out.
+
+98
+00:05:48,380 --> 00:05:52,430
+The crew turned back toward Jakarta, and kept trying to restart the engines.
+
+99
+00:05:52,750 --> 00:05:57,240
+For around thirteen minutes, the 747 glided with no power.
+
+100
+00:05:58,020 --> 00:06:04,930
+But as it came down, out of the cloud and into colder air, the melted ash cooled, hardened and broke away.
+
+101
+00:06:04,580 --> 00:06:09,330
+At about thirteen thousand feet, one engine came back to life.
+
+102
+00:06:09,520 --> 00:06:10,490
+Then another.
+
+103
+00:06:10,800 --> 00:06:11,850
+And then the rest.
+
+104
+00:06:12,410 --> 00:06:15,050
+The 747 landed safely in Jakarta.
+
+105
+00:06:15,230 --> 00:06:16,690
+Everyone survived.
+
+106
+00:06:17,130 --> 00:06:23,790
+And because of nights like this one, the world now has special centers that track volcanic ash and warn pilots.
+
+107
+00:06:24,650 --> 00:06:28,600
+So, what really happens if a plane loses both engines?
+
+108
+00:06:28,800 --> 00:06:30,020
+It doesn't fall.
+
+109
+00:06:30,100 --> 00:06:31,130
+It glides.
+
+110
+00:06:31,330 --> 00:06:32,830
+The controls still work.
+
+111
+00:06:32,850 --> 00:06:34,520
+And the pilots have a plan.
+
+112
+00:06:35,150 --> 00:06:40,910
+They practice engine failures in simulators again and again, so the steps are automatic.
+
+113
+00:06:41,340 --> 00:06:44,360
+And losing both engines at once is extremely rare.
+
+114
+00:06:44,580 --> 00:06:48,260
+A twin engine airliner is built to keep flying safely on just one.
+
+115
+00:06:48,770 --> 00:06:53,810
+Long flights over the ocean even have to stay within reach of an airport on a single engine.
+
+116
+00:06:54,460 --> 00:06:57,180
+Every story you heard today had the same ending.
+
+117
+00:06:57,340 --> 00:07:01,950
+Not because of luck, but because of wings, backup systems, and training.
+
+118
+00:07:02,460 --> 00:07:06,350
+So next time you feel a bump at thirty-five thousand feet, remember.
+
+119
+00:07:06,630 --> 00:07:10,450
+Even with every engine silent, your plane is still flying.
+
+120
+00:07:10,920 --> 00:07:15,480
+If you want to see what's hidden inside the machines you trust every day, subscribe.

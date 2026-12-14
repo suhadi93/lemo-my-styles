@@ -1,0 +1,362 @@
+  0.35-  2.64 June 24, 1982
+  3.00-  3.87 Night
+  4.26-  5.57 A Boeing 747
+  5.57-  6.37 is cruising
+  6.37-  7.88 at 37,000
+  7.88-  9.88 feet over Java, Indonesia
+ 10.41- 12.56 Then, one by one,
+ 12.56- 14.27 all four engines stop
+ 14.83- 15.62 The captain picks
+ 15.62- 16.42 up the microphone
+ 16.42- 17.04 and says one
+ 17.04- 18.53 of the calmest sentences
+ 18.53- 20.12 in aviation history
+ 21.00- 22.04 Ladies and gentlemen,
+ 22.04- 22.45 this is
+ 22.45- 23.68 your captain speaking
+ 24.02- 24.67 We have
+ 24.67- 26.14 a small problem
+ 26.14- 26.55 *All four*
+ 26.55- 27.62 *engines have stopped*
+ 28.27- 30.45 263 people,
+ 30.45- 31.35 in the dark,
+ 31.35- 32.77 with no engines
+ 33.75- 34.57 Most of us imagine
+ 34.57- 35.16 the next part like
+ 35.16- 35.62 a movie
+ 35.62- 37.08 The plane tips forward
+ 37.08- 37.71 and falls out
+ 37.71- 38.59 of the sky
+ 38.94- 39.26 But that's
+ 39.26- 40.43 not what happens
+ 40.43- 41.84 Not even close
+ 42.61- 42.93 Today,
+ 42.93- 43.88 we're going to cut
+ 43.88- 44.69 a jet in half
+ 44.69- 45.60 and find out what
+ 45.60- 46.71 really happens when
+ 46.71- 47.56 the engines go quiet
+ 47.56- 49.21 And at the end,
+ 49.21- 49.70 we'll come back
+ 49.70- 51.14 to that 747,
+ 51.14- 51.82 and find out how
+ 51.82- 52.58 it ended
+ 53.44- 54.24 Here's the first thing
+ 54.24- 55.52 most people don't know
+ 55.84- 56.74 Engines don't hold
+ 56.74- 57.77 a plane up
+ 57.77- 58.60 *Wings do*
+ 59.37- 59.86 As the wing
+ 59.86- 61.10 moves through the air,
+ 61.10- 61.61 its shape
+ 61.61- 63.39 pushes air downward
+ 63.39- 64.47 And the air pushes
+ 64.47- 65.34 the wing up
+ 65.66- 66.80 That's *lift*
+ 67.55- 68.34 The engines only
+ 68.34- 69.63 have one job
+ 69.63- 70.04 to push
+ 70.04- 71.25 the plane forward,
+ 71.25- 71.91 so air keeps
+ 71.91- 73.25 flowing over the wings
+ 73.90- 74.21 So when
+ 74.21- 75.51 the engines stop,
+ 75.51- 75.91 the wings
+ 75.91- 77.19 don't stop working
+ 77.50- 78.10 The plane
+ 78.10- 79.12 simply trades height
+ 79.12- 79.99 for speed
+ 80.42- 80.82 It tips
+ 80.82- 82.35 its nose slightly down,
+ 82.35- 83.34 and it *glides*
+ 84.02- 84.84 How far?
+ 85.31- 86.07 Pilots call
+ 86.07- 87.61 it the *glide ratio*
+ 88.19- 89.14 A modern airliner
+ 89.14- 90.51 can travel roughly 15
+ 90.51- 91.30 feet forward
+ 91.30- 92.05 for every foot
+ 92.05- 92.94 it drops
+ 93.63- 94.41 From a cruising height
+ 94.41- 96.51 of about 35,000 feet,
+ 96.86- 97.38 that works out
+ 97.38- 99.22 to roughly 100 miles,
+ 99.22-101.12 about 160 kilometers,
+101.12-102.07 in calm air
+102.86-103.48 At that point,
+103.48-104.91 the plane isn't falling
+104.91-105.95 It's flying
+105.95-107.60 Just slowly downhill
+108.52-109.13 But a plane
+109.13-110.83 is more than wings
+110.83-111.65 The pilots still need
+111.65-112.63 to steer it,
+112.63-114.15 and see their instruments
+114.15-114.52 And all
+114.52-116.26 of that needs power
+116.64-117.93 Normally, that power comes
+117.93-118.69 from generators
+118.69-119.92 on the engines
+119.92-120.80 So what happens when
+120.80-122.24 the engines stop?
+122.59-123.16 Even with no
+123.16-124.23 fuel burning,
+124.23-124.99 the air rushing
+124.99-125.79 in keeps the big
+125.79-126.60 fan at the front
+126.60-128.03 of the engine spinning
+128.03-129.89 Pilots call this *windmilling*
+129.89-130.93 And sometimes it's enough
+130.93-131.69 to help restart
+131.69-132.53 the engine
+132.92-133.53 In the tail,
+133.53-134.52 there's often a small
+134.52-136.33 engine called the APU,
+136.33-137.90 the auxiliary power unit
+138.21-138.86 It's normally used
+138.86-139.55 on the ground,
+139.55-140.45 but in the air
+140.45-141.01 it can make
+141.01-142.30 electricity too
+142.81-144.29 And on many airliners,
+144.29-145.28 there's one more trick
+145.28-146.64 hidden in the belly
+146.64-147.79 A little propeller called
+147.79-149.52 the *ram air turbine*
+149.85-150.60 When the main power
+150.60-151.35 is lost,
+151.35-152.30 it can swing down
+152.30-153.55 into the wind
+153.55-154.64 The air spins it,
+154.64-155.47 and it makes just
+155.47-156.06 enough power
+156.06-157.32 for the essentials
+157.32-158.23 the *flight controls*,
+158.23-159.74 and the key instruments
+159.74-160.45 So the cockpit
+160.45-161.96 doesn't go dark
+161.96-162.48 The plane
+162.48-163.84 can still be flown
+164.70-167.64 January 15, 2009
+167.64-169.38 An Airbus A320 takes
+169.38-170.66 off from LaGuardia Airport
+170.66-171.42 in New York,
+171.42-173.21 with 155 people
+173.21-174.05 on board
+174.54-176.01 About two minutes later,
+176.01-176.35 at less
+176.35-177.85 than 3,000 feet,
+177.85-178.38 it flies
+178.38-178.92 into a flock
+178.92-180.25 of *Canada geese*
+180.66-182.56 Both engines swallow birds
+182.56-183.53 Both lose almost
+183.53-185.19 all their thrust
+185.19-186.95 Captain Chesley Sullenberger starts
+186.95-187.85 the APU,
+187.85-188.85 takes control,
+188.85-190.25 and checks his options
+190.61-191.55 The runways behind him
+191.55-192.11 are too far
+192.11-193.13 to reach safely
+193.52-194.15 So he makes
+194.15-195.60 a bold decision
+195.60-196.63 He *glides* the plane
+196.63-198.25 onto the *Hudson River*
+198.80-199.28 Just three
+199.28-199.95 and a half minutes
+199.95-201.27 after hitting the birds,
+201.27-202.18 the plane touches down
+202.18-203.53 on the water, level,
+203.53-204.52 with the nose up,
+204.52-204.98 and stays
+204.98-206.27 in one piece
+206.27-206.94 Within minutes,
+206.94-208.21 ferries arrive
+208.21-208.72 People stand
+208.72-210.24 on the wings, waiting
+210.66-213.25 All 155 survived
+214.11-214.69 Sometimes,
+214.69-216.22 the engines don't fail
+216.22-217.17 They simply run out
+217.17-217.90 of fuel
+218.40-220.92 July 23, 1983
+221.43-222.27 A brand new Boeing
+222.27-224.10 767 of Air Canada
+224.10-224.71 is flying
+224.71-226.48 from Montreal to Edmonton
+227.43-228.40 Canada was switching
+228.40-229.69 to the metric system,
+229.69-230.57 and this new jet
+230.57-231.38 measured its fuel
+231.38-232.57 in *kilograms*
+232.57-233.68 But a conversion was
+233.68-234.71 done with the factor
+234.71-236.06 for *pounds*
+236.06-237.04 The result?
+237.04-237.86 The plane took off
+237.86-238.85 with *less than half*
+238.85-240.11 the fuel it needed
+240.68-241.87 At 41,000 feet,
+241.87-244.01 both engines went quiet
+244.71-245.24 The captain,
+245.24-246.33 Robert Pearson,
+246.33-246.87 happened to be
+246.87-248.78 an experienced *glider pilot*
+248.78-249.61 The nearest runway they
+249.61-250.30 could reach
+250.30-251.31 was at Gimli,
+251.31-251.60 an old
+251.60-252.42 air force base,
+252.42-253.44 now partly used as
+253.44-254.38 a race track
+255.12-255.67 He was coming
+255.67-256.88 in too high
+256.88-257.85 So he did something
+257.85-258.64 you'd normally see
+258.64-260.10 in a small glider
+260.10-261.34 He crossed the controls
+261.34-261.77 and turned
+261.77-263.46 the plane slightly *sideways*,
+263.46-264.01 to let the air
+264.01-264.77 slow it down
+264.77-266.23 and lose height fast
+266.65-267.59 The nose wheel collapsed
+267.59-268.13 on landing
+268.13-269.78 But all 69 people
+269.78-271.19 on board walked away
+272.15-272.95 And then there's
+272.95-274.54 the record holder
+274.54-277.16 August 24, 2001
+277.16-277.92 An Airbus
+277.92-279.41 A330 is crossing
+279.41-280.21 the Atlantic,
+280.21-281.95 from Toronto to Lisbon,
+281.95-283.64 with 306 people
+283.64-284.59 on board
+284.97-285.79 A fuel line had
+285.79-287.47 been damaged during maintenance
+287.47-288.79 *Fuel was leaking* out,
+288.79-290.89 high over the ocean
+290.89-292.35 One engine stopped
+292.35-293.86 Then the other
+294.29-295.38 The nearest land was
+295.38-296.43 a small island
+296.43-297.45 in the Azores,
+297.45-299.62 about 75 miles away
+299.97-301.73 Captain Robert Piché glided
+301.73-302.10 the jet
+302.10-303.57 for about *19 minutes*,
+303.57-304.38 with nothing
+304.38-305.50 but water below
+305.81-306.85 He arrived too high
+306.85-307.89 and too fast,
+307.89-308.27 so he made
+308.27-309.30 a series of wide
+309.30-310.10 turns to burn
+310.10-311.20 off height
+311.20-312.53 The landing was hard
+312.53-313.45 Tires burst
+313.45-313.98 But all
+313.98-316.67 306 people survived
+316.67-316.95 It's one
+316.95-318.16 of the longest *glides*
+318.16-318.88 ever flown
+318.88-320.27 by a passenger jet
+321.31-321.99 Now,
+321.99-323.55 back to that 747
+323.55-324.79 over Indonesia
+325.48-326.28 That night,
+326.28-326.89 a volcano
+326.89-328.16 called Mount Galunggung,
+328.16-328.90 in West Java,
+328.90-329.99 was erupting
+330.30-331.29 Its ash cloud was
+331.29-333.08 invisible in the dark,
+333.08-333.72 and it didn't show
+333.72-333.91 up on
+333.91-334.99 the weather radar
+335.46-336.71 *Volcanic ash* is made
+336.71-337.60 of tiny bits
+337.60-339.23 of rock and glass
+339.60-340.85 Inside a jet engine,
+340.85-341.64 it gets hot enough
+341.64-342.90 to *melt*
+342.90-343.58 Then it sticks
+343.58-344.82 to the hot parts,
+344.82-346.17 chokes the airflow,
+346.17-346.69 and the fire
+346.69-347.53 goes out
+348.43-349.19 The crew turned
+349.19-350.42 back toward *Jakarta*,
+350.42-351.09 and kept trying
+351.09-352.48 to restart the engines
+352.80-354.29 For around 13 minutes,
+354.29-355.80 the 747 glided
+355.80-357.29 with no power
+358.07-358.33 But as
+358.33-359.18 it came down,
+359.18-359.92 out of the cloud
+359.92-361.37 and into colder air,
+361.37-363.25 the melted ash cooled,
+363.25-364.63 hardened and *broke away*
+364.63-367.68 At about 13,000 feet,
+367.68-368.53 one engine came back
+368.53-369.57 to life
+369.57-370.54 Then another
+370.85-371.90 And then the rest
+372.46-374.20 The 747 landed safely
+374.20-375.28 in *Jakarta*
+375.28-376.74 Everyone survived
+377.18-377.66 And because
+377.66-378.26 of nights like
+378.26-379.21 this one,
+379.21-379.99 the world now has
+379.99-381.39 special centers that track
+381.39-382.52 *volcanic ash*
+382.52-383.84 and warn pilots
+384.70-384.90 So,
+384.90-386.59 what really happens if
+386.59-387.08 a plane
+387.08-388.85 loses both engines?
+388.85-390.15 It doesn't fall
+390.15-391.38 It *glides*
+391.38-392.90 The controls still work
+392.90-393.75 And the pilots have
+393.75-394.57 a plan
+395.20-396.64 They practice engine failures
+396.64-398.08 in simulators again
+398.08-399.34 and again,
+399.34-399.86 so the steps
+399.86-400.96 are automatic
+401.39-402.36 And losing both engines
+402.36-402.81 at once
+402.81-404.63 is extremely rare
+404.63-405.74 A twin engine airliner
+405.74-406.52 is built to keep
+406.52-407.27 flying safely
+407.27-408.31 on just one
+408.82-409.63 Long flights over
+409.63-410.88 the ocean even have
+410.88-411.82 to stay within reach
+411.82-412.44 of an airport
+412.44-413.86 on a single engine
+414.51-415.49 Every story you heard
+415.49-416.14 today had
+416.14-417.39 the same ending
+417.39-418.25 Not because of luck,
+418.25-419.75 but because of wings,
+419.75-421.16 backup systems,
+421.16-422.00 and *training*
+422.51-423.21 So next time you
+423.21-423.80 feel a bump
+423.80-426.68 at 35,000 feet, remember
+426.68-427.53 Even with every
+427.53-428.75 engine silent,
+428.75-429.34 your plane
+429.34-430.50 is *still flying*
+430.97-431.29 If you want
+431.29-432.08 to see what's hidden
+432.08-432.99 inside the machines
+432.99-434.65 you trust every day,
+434.65-435.53 *subscribe*

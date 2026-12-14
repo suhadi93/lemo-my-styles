@@ -1,0 +1,321 @@
+  0.35-  2.73 June 18, *2023*
+  2.73-  4.09 A small submersible called
+  4.09-  5.75 *Titan* is diving toward
+  5.75-  6.16 the wreck
+  6.16-  7.42 of the Titanic
+  7.42-  8.99 Five people are inside
+  9.81- 12.07 At about 3,300 meters,
+ 12.07- 12.96 it sends a short
+ 12.96- 13.70 text message
+ 13.70- 14.91 to the ship above
+ 14.91- 16.43 Then nothing
+ 16.43- 17.65 No more messages
+ 17.65- 18.83 No more tracking
+ 18.83- 20.23 Just *silence*
+ 20.65- 21.82 4 days later,
+ 21.82- 22.88 its pieces are found
+ 22.88- 24.34 on the sea floor
+ 24.34- 25.83 So what really happens
+ 25.83- 26.57 when a submarine
+ 26.57- 27.93 goes too deep?
+ 27.93- 28.66 How can a vessel
+ 28.66- 29.44 built to survive
+ 29.44- 30.19 the ocean
+ 30.19- 30.91 be destroyed
+ 30.91- 31.69 in a *fraction*
+ 31.69- 32.89 *of a second*?
+ 32.89- 33.22 And how
+ 33.22- 34.30 have some crews,
+ 34.30- 35.44 trapped on the bottom,
+ 35.44- 35.97 still made
+ 35.97- 37.29 it home alive?
+ 37.59- 38.64 To understand,
+ 38.64- 38.99 we need
+ 38.99- 40.01 to look inside
+ 40.87- 42.14 A submarine dives using
+ 42.14- 42.92 big tanks
+ 42.92- 44.67 called *ballast tanks*
+ 44.67- 45.65 On the surface they
+ 45.65- 46.63 are full of air,
+ 46.63- 47.91 so the boat floats
+ 48.23- 49.14 Open the vents,
+ 49.14- 50.76 seawater rushes in,
+ 50.76- 52.02 the boat gets heavier,
+ 52.02- 53.03 and it sinks
+ 53.40- 54.39 To come back up,
+ 54.39- 55.37 the crew blows high
+ 55.37- 56.06 *pressure* air
+ 56.06- 56.76 into the tanks
+ 56.76- 57.36 and pushes
+ 57.36- 58.40 the water out
+ 58.80- 59.89 But going down has
+ 59.89- 60.79 a price
+ 61.19- 62.69 Every 10 meters of seawater
+ 62.69- 63.56 adds about one
+ 63.56- 65.43 more atmosphere of *pressure*
+ 65.43- 66.75 At 100 meters,
+ 66.75- 67.54 the water squeezes
+ 67.54- 69.47 the hull 11 times harder
+ 69.47- 69.96 than the air
+ 69.96- 71.34 you're breathing right now
+ 71.73- 73.89 At 3,300 meters,
+ 73.89- 74.50 it is more than
+ 74.50- 76.43 300 kg on every
+ 76.43- 77.62 square centimeter
+ 77.98- 78.83 That is like stacking
+ 78.83- 79.72 a small car
+ 79.72- 81.01 on a postage stamp
+ 81.59- 82.25 The only thing holding
+ 82.25- 83.07 the ocean back
+ 83.07- 84.46 is the *pressure hull*
+ 84.46- 85.07 a thick tube
+ 85.07- 86.04 of steel,
+ 86.04- 87.42 or something stronger
+ 87.74- 89.20 Everything depends on it
+ 90.06- 91.88 Every military submarine has
+ 91.88- 93.25 a *test depth*
+ 93.25- 94.34 That is the deepest
+ 94.34- 94.85 it is allowed
+ 94.85- 95.23 to go
+ 95.23- 96.65 in normal service
+ 97.03- 97.63 Far below
+ 97.63- 98.41 it is a number
+ 98.41-100.33 nobody wants to reach
+100.33-101.52 the *crush depth*
+101.98-102.35 That is where
+102.35-102.80 the hull
+102.80-104.25 is expected to fail
+104.96-105.70 The gap between
+105.70-106.15 the two
+106.15-107.61 is a *safety margin*,
+107.61-108.88 built in on purpose
+109.48-110.41 But a margin only
+110.41-111.15 works if
+111.15-112.72 the hull is perfect
+113.18-114.39 A weak weld
+114.39-115.72 A cracked pipe
+115.72-116.91 A material that slowly
+116.91-117.61 gets tired
+117.61-118.92 after many dives
+119.33-119.92 Any of these
+119.92-120.33 can move
+120.33-121.87 the *crush depth* closer
+122.51-123.04 And when a hull
+123.04-124.44 fails at great depth,
+124.44-124.73 it does
+124.73-125.99 not leak slowly
+126.38-128.01 It collapses inward
+128.01-128.99 All at once
+129.38-130.06 The air inside
+130.06-131.27 is squeezed so fast
+131.27-131.82 that it heats
+131.82-132.95 up violently
+133.33-134.69 It's called an *implosion*
+135.00-135.80 And it is over
+135.80-136.53 in a *fraction*
+136.53-137.42 *of a second*
+138.49-140.77 April 10, 1963
+141.11-142.45 The American nuclear submarine
+142.45-143.79 *Thresher* is doing deep
+143.79-144.46 diving tests
+144.46-145.75 in the Atlantic
+145.75-146.51 On board
+146.51-148.45 are 129 men
+149.20-150.49 Near its *test depth*,
+150.49-151.33 the boat reports
+151.33-152.58 a minor problem
+153.08-154.65 Investigators later concluded
+154.65-155.63 a pipe joint most
+155.63-156.71 likely failed
+156.71-157.77 and seawater sprayed
+157.77-158.98 into the engine room
+159.45-160.97 The reactor shut down
+160.97-162.64 The boat lost propulsion
+163.06-163.69 The crew tried
+163.69-165.18 the emergency blow,
+165.18-166.06 high *pressure* air
+166.06-167.42 into the *ballast tanks*
+167.75-168.61 But moisture
+168.61-169.39 in the air system
+169.39-170.56 froze into *ice*
+170.56-171.89 and blocked the flow
+172.45-173.96 The *Thresher* kept sinking
+174.52-175.50 It passed its *crush*
+175.50-177.34 *depth* and broke apart
+178.08-179.26 Nobody survived
+179.93-182.45 This disaster changed everything
+182.45-183.59 The US Navy created
+183.59-184.39 a strict safety
+184.39-186.21 program called *SUBSAFE*
+186.63-187.57 Every pipe,
+187.57-188.63 every weld,
+188.63-189.62 every part that keeps
+189.62-190.92 the water out must
+190.92-192.80 be checked and documented
+192.80-194.10 Remember that name
+194.10-194.50 It matters
+194.50-195.31 at the end
+196.17-196.89 But not every
+196.89-198.59 sinking ends in tragedy
+199.06-200.90 May 1939
+200.90-202.30 The submarine *Squalus*
+202.30-202.97 is on a test
+202.97-204.59 dive off New Hampshire
+204.59-206.68 when a valve fails
+206.68-207.04 The back
+207.04-208.47 of the boat floods
+208.47-208.91 It sinks
+208.91-209.61 to the bottom,
+209.61-211.65 about 70 meters down
+212.10-213.24 26 men die
+213.24-215.01 in the flooded compartments
+215.01-216.58 But 33 survivors are
+216.58-217.38 alive in the front
+217.38-218.64 part of the boat
+218.64-219.58 Cold
+219.58-220.77 In the dark
+220.77-221.31 Running out
+221.31-222.28 of fresh air
+223.02-223.81 Above them,
+223.81-224.87 the Navy tries something
+224.87-225.95 never used before
+225.95-227.54 in a real emergency
+227.54-228.90 a *rescue chamber*
+228.90-229.30 It's like
+229.30-230.81 a giant diving bell
+230.81-231.36 It is lowered
+231.36-232.41 on a cable,
+232.41-233.04 seals onto
+233.04-234.66 the submarine's escape hatch,
+234.66-235.15 and the men
+235.15-236.39 climb inside
+236.86-238.06 In 4 trips,
+238.06-239.81 over about 13 hours,
+239.81-241.06 the chamber brings every
+241.06-241.75 single one
+241.75-243.10 of the 33 survivors
+243.10-244.53 back to the surface
+244.84-245.61 It was the *first*
+245.61-246.66 *time* in history
+246.66-247.69 a crew was rescued
+247.69-248.97 from a sunken submarine
+248.97-249.74 this way
+250.60-252.45 August 2000
+252.45-254.26 The Russian submarine *Kursk*
+254.26-254.94 is on a naval
+254.94-255.71 exercise in
+255.71-256.89 the Barents Sea
+257.34-258.92 A torpedo explodes inside
+258.92-259.40 the front
+259.40-260.34 of the boat
+260.85-262.60 About 2 minutes later,
+262.60-262.92 a much
+262.92-264.67 bigger explosion follows
+265.02-265.82 The *Kursk*
+265.82-267.54 sinks to the bottom,
+267.54-269.95 only about 100 meters down
+269.95-270.50 Shallow enough
+270.50-271.61 for a rescue
+272.15-272.73 And in the very
+272.73-274.35 back of the submarine,
+274.35-275.60 *23* sailors
+275.60-277.05 are still alive
+277.58-278.05 One of them,
+278.05-278.90 an officer
+278.90-280.87 named Dmitry Kolesnikov,
+280.87-281.50 writes a note
+281.50-282.39 in the dark
+282.86-283.93 *23* people are
+283.93-285.66 in the ninth compartment
+285.66-286.16 None of us
+286.16-286.48 can get
+286.48-287.51 to the surface
+288.00-289.38 Rescue attempts struggle
+289.38-290.72 for days
+290.72-291.82 When divers finally open
+291.82-292.65 the hatch,
+292.65-294.45 the compartment is flooded
+294.93-296.34 All 118 men
+296.34-298.01 on board are lost
+298.66-299.44 The *Kursk*
+299.44-301.09 shows a hard truth
+301.09-302.89 even in shallow water,
+302.89-303.65 *time* is
+303.65-304.61 the real enemy
+305.47-308.07 April 21, 2021
+308.37-310.46 The Indonesian submarine KRI
+310.46-312.31 *Nanggala* 402
+312.31-312.84 is diving
+312.84-313.57 for a torpedo
+313.57-315.46 exercise north of Bali
+316.20-317.65 Then the contact
+317.65-318.58 is lost
+319.53-321.12 Ships, planes and help
+321.12-322.40 from several countries join
+322.40-323.26 the search
+323.73-324.68 4 days later,
+324.68-326.31 sonar finds the wreck
+326.78-327.29 It lies
+327.29-329.52 at 838 meters,
+329.52-330.32 far deeper than
+330.32-330.80 the boat was
+330.80-332.21 ever designed to go
+332.62-333.70 And it is broken
+333.70-335.08 into *three pieces*
+335.63-336.68 All 53 crew
+336.68-338.07 members are lost
+339.03-340.21 Indonesia remembers them
+340.21-341.30 with a phrase
+341.68-343.41 on *eternal patrol*
+344.02-345.04 Their story shows what
+345.04-346.18 the deep really means
+346.18-347.34 for a submarine
+347.74-348.95 Below its limit,
+348.95-349.43 there is no
+349.43-350.57 second chance
+350.99-351.29 Not for
+351.29-352.79 the strongest hull
+352.79-353.05 Not for
+353.05-354.09 the bravest crew
+355.13-356.57 So, are submarines
+356.57-358.23 just floating coffins?
+359.00-359.82 Not at all
+361.20-362.13 Remember *SUBSAFE*,
+362.13-363.65 the program created after
+363.65-364.59 the *Thresher*?
+365.21-366.09 Since it started,
+366.09-367.31 the US Navy has
+367.31-368.35 not lost a single
+368.35-370.26 submarine certified under it
+371.08-372.30 Modern submarines make their
+372.30-373.81 own *oxygen* from seawater
+373.81-374.74 and clean the air
+374.74-376.19 of carbon dioxide
+377.20-378.75 Crews train for escape
+379.16-380.24 Navies around the world
+380.24-381.50 keep rescue systems ready
+381.50-382.30 to fly anywhere
+382.30-383.19 in the world
+384.07-384.96 And *Titan*?
+385.93-386.90 It was never classed
+386.90-387.66 or certified
+387.66-389.29 by an independent agency
+390.06-390.78 Its hull was made
+390.78-391.52 of *carbon fiber*,
+391.52-392.69 a material
+392.69-393.35 that can weaken
+393.35-394.85 with every deep dive
+396.05-397.30 The Coast Guard investigation
+397.30-398.01 later concluded
+398.01-398.79 that the disaster
+398.79-399.65 was *preventable*
+399.65-401.55 The ocean
+401.55-402.92 doesn't forgive mistakes
+404.02-404.23 But it
+404.23-405.58 can be respected
+406.64-407.36 And every rule
+407.36-408.26 that keeps a submarine
+408.26-409.25 safe today
+409.58-410.46 was written because
+410.46-411.03 of the crews
+411.03-412.26 who didn't come home
