@@ -1,0 +1,475 @@
+  0.35-  1.00 A ship made
+  1.00-  2.71 of 52,000 tons
+  2.71-  3.34 of steel
+  3.34-  5.29 can float for years
+  5.29-  6.31 Then a hole smaller
+  6.31-  7.51 than a dining table
+  7.51-  7.99 can send
+  7.99-  8.75 it to the bottom
+  8.75- 10.75 in under three hours
+ 10.75- 11.36 That's what happened
+ 11.36- 12.77 to the *Titanic*
+ 12.77- 14.32 Investigators later estimated
+ 14.32- 15.37 that the total opening
+ 15.37- 16.23 in her hull
+ 16.23- 18.21 was only about *1 m²*,
+ 18.21- 19.55 spread along thin gashes
+ 19.55- 20.53 in the plates
+ 20.85- 22.18 So how does something
+ 22.18- 23.16 that small
+ 23.16- 25.19 beat something that big?
+ 25.19- 26.07 To understand it,
+ 26.07- 26.46 we need
+ 26.46- 27.91 to know three things
+ 28.21- 29.60 why a ship floats,
+ 29.60- 31.12 how water gets inside,
+ 31.12- 32.43 and the exact moment
+ 32.43- 33.03 when floating
+ 33.03- 34.57 stops being possible
+ 36.69- 37.78 Drop a steel bolt
+ 37.78- 38.29 in water,
+ 38.29- 39.69 and it sinks
+ 39.69- 40.89 Shape that same steel
+ 40.89- 41.86 into a hull,
+ 41.86- 43.03 and it floats
+ 43.36- 43.98 The rule behind
+ 43.98- 44.53 this is more
+ 44.53- 46.07 than 2,000 years old
+ 46.07- 48.36 It's called *Archimedes* principle
+ 48.36- 49.33 Anything in water
+ 49.33- 50.33 is pushed upward
+ 50.33- 51.32 by a force equal
+ 51.32- 51.84 to the weight
+ 51.84- 52.42 of the water
+ 52.42- 53.74 it pushes aside
+ 54.12- 54.44 A ship
+ 54.44- 56.20 is mostly empty space
+ 56.20- 57.48 Steel on the outside,
+ 57.48- 58.92 air on the inside
+ 58.92- 59.47 So it can push
+ 59.47- 60.49 aside a huge amount
+ 60.49- 61.20 of water
+ 61.20- 61.90 while weighing much
+ 61.90- 63.38 less than that water
+ 63.71- 64.84 The ship sinks deeper
+ 64.84- 65.50 until the water
+ 65.50- 66.45 it displaces
+ 66.45- 67.35 weighs exactly as
+ 67.35- 68.21 much as the ship
+ 68.21- 69.82 Then it stops
+ 69.82- 71.08 That's floating
+ 71.08- 71.80 It works the same
+ 71.80- 72.43 way for a small
+ 72.43- 73.06 fishing boat
+ 73.06- 73.88 and for an aircraft
+ 73.88- 76.59 carrier weighing 100,000 tons
+ 76.59- 77.37 The bigger the ship,
+ 77.37- 78.24 the more water
+ 78.24- 78.52 it has
+ 78.52- 79.61 to push aside
+ 80.31- 80.66 The part
+ 80.66- 81.35 of the hull still
+ 81.35- 82.27 above the waterline
+ 82.27- 82.80 is the ship's
+ 82.80- 84.12 safety reserve
+ 84.12- 84.81 Engineers call
+ 84.81- 86.35 it *reserve buoyancy*
+ 86.78- 87.66 That's why cargo ships
+ 87.66- 88.51 have a mark painted
+ 88.51- 89.06 on their side,
+ 89.06- 90.50 called a *load line*
+ 90.50- 91.32 It shows how deep
+ 91.32- 92.07 the ship is allowed
+ 92.07- 92.38 to sit
+ 92.38- 93.27 in the water
+ 93.63- 94.35 Load the ship until
+ 94.35- 95.40 that mark goes under,
+ 95.40- 96.20 and you are spending
+ 96.20- 97.50 the safety reserve before
+ 97.50- 99.10 the journey even starts
+ 99.72-100.53 Every ton of water
+100.53-101.39 that gets inside
+101.39-101.94 eats away
+101.94-102.97 at that reserve
+104.33-105.29 Water entering through
+105.29-107.25 a hole doesn't trickle
+107.25-107.75 It's pushed
+107.75-108.61 in by the pressure
+108.61-109.72 of the sea,
+109.72-110.18 and the deeper
+110.18-111.02 the hole,
+111.02-112.46 the harder it pushes
+113.22-114.32 Even a small opening
+114.32-115.32 a few metres below
+115.32-116.47 the waterline can let
+116.47-117.52 in hundreds of tons
+117.52-118.95 of water in minutes
+119.32-120.06 Pumps can slow
+120.06-121.08 it down,
+121.08-122.33 but they rarely win
+122.68-122.94 And as
+122.94-124.23 the ship gets heavier,
+124.23-125.41 it sits lower
+125.76-126.99 The hole goes deeper,
+126.99-128.46 the pressure rises,
+128.46-129.31 and the water comes
+129.31-130.56 in even faster
+131.03-132.19 So engineers divide
+132.19-132.48 the hull
+132.48-133.23 with watertight
+133.23-135.08 walls called *bulkheads*,
+135.08-135.45 like an ice
+135.45-136.27 cube tray
+136.58-138.10 If one section floods,
+138.10-139.29 the others stay dry
+140.09-141.64 The *Titanic* had *16*
+141.64-143.06 of these compartments
+143.06-143.93 She could stay afloat
+143.93-144.18 with her
+144.18-145.51 first four flooded
+146.14-147.11 The iceberg
+147.11-148.50 opened *at least five*
+149.13-150.09 And her *bulkheads* didn't
+150.09-150.69 reach all the way
+150.69-151.89 to the top
+151.89-152.41 As the bow
+152.41-153.41 sank lower,
+153.41-154.60 water spilled over each
+154.60-155.15 wall into
+155.15-156.15 the next compartment,
+156.15-157.69 one after another
+158.04-158.73 From that moment,
+158.73-159.24 the ship was
+159.24-160.94 not going to survive
+160.94-161.29 It was only
+161.29-162.27 a question of time
+164.87-165.41 Not every ship
+165.41-166.65 goes down slowly,
+166.65-167.99 bow first
+167.99-168.83 Some roll over
+168.83-170.08 in seconds
+170.08-171.76 That depends on *stability*
+172.29-173.10 Every ship has
+173.10-174.35 a center of gravity,
+174.35-174.88 where its weight
+174.88-175.82 pulls down,
+175.82-176.42 and a center
+176.42-177.43 of buoyancy,
+177.43-177.87 where the water
+177.87-178.82 pushes up
+179.60-180.51 When a ship leans,
+180.51-181.04 the push
+181.04-181.96 from the water moves
+181.96-182.80 to the low side
+182.80-183.30 and rolls
+183.30-184.66 it back upright
+184.66-185.59 Like a weighted toy
+185.59-186.34 that always stands
+186.34-187.27 up again
+187.27-188.63 But loose water inside
+188.63-190.18 the ship breaks this
+190.59-191.51 When the ship leans,
+191.51-192.27 the water rushes
+192.27-192.67 to the low
+192.67-193.64 side too,
+193.64-194.56 and its weight pushes
+194.56-196.28 the ship further over
+196.28-196.91 This is called
+196.91-198.45 the *free surface effect*
+199.08-199.79 Car ferries
+199.79-201.56 are especially vulnerable,
+201.56-202.08 because they have
+202.08-203.80 one huge open deck
+204.23-205.54 In 1987,
+205.54-206.30 the Herald of Free
+206.30-207.39 Enterprise left port
+207.39-207.62 with her
+207.62-208.84 bow doors open
+209.21-210.02 Water poured onto
+210.02-210.87 the car deck,
+210.87-211.74 and she rolled over
+211.74-213.32 in about *90 seconds*
+213.71-215.56 193 people died
+216.72-217.93 Having lifeboats is not
+217.93-218.58 the same as being
+218.58-220.01 able to use them
+220.01-220.72 Lifeboats hang
+220.72-221.23 on the sides
+221.23-222.09 of the ship
+222.09-222.54 When the ship
+222.54-223.71 leans too far,
+223.71-224.09 the boats
+224.09-224.82 on the low side
+224.82-225.53 swing out over
+225.53-226.25 the water,
+226.25-227.57 away from the deck
+227.57-228.40 On the high side,
+228.40-229.40 they swing back
+229.40-230.34 and get stuck against
+230.34-231.17 the hull
+231.56-233.33 Today, rules require lifeboats
+233.33-234.29 to launch even when
+234.29-234.60 a ship
+234.60-236.38 is leaning *20 degrees*
+236.38-237.16 Beyond that,
+237.16-238.13 launching gets harder
+238.13-239.49 with every degree
+239.99-241.17 In 1994,
+241.17-242.63 the car ferry *Estonia*
+242.63-243.50 sank in a storm
+243.50-244.78 in the Baltic Sea
+244.78-245.15 Her bow
+245.15-246.34 door broke open,
+246.34-247.00 water flooded
+247.00-247.58 the car deck,
+247.58-248.66 and she leaned over
+248.66-249.77 so fast that most
+249.77-250.76 lifeboats could never
+250.76-251.91 be launched
+251.91-254.05 852 people died
+254.05-256.39 Only 137 survived
+256.70-258.32 Power matters too
+258.32-259.37 On the *Titanic*,
+259.37-260.65 the engineers stayed below
+260.65-260.93 to keep
+260.93-262.13 the generators running,
+262.13-262.77 so the lights
+262.77-263.62 and the radio worked
+263.62-265.25 almost until the end
+265.25-265.76 None of those
+265.76-267.12 engineers survived
+269.18-269.66 When a ship
+269.66-270.49 is sinking,
+270.49-271.73 the most important question
+271.73-272.91 is simple
+272.91-274.23 does anyone know?
+274.75-275.90 In 1912,
+275.90-276.56 radio at sea
+276.56-277.84 was still new
+277.84-279.21 The Titanic's operators sent
+279.21-280.67 distress calls for help,
+280.67-281.15 using both
+281.15-282.95 the old signal, *CQD*,
+282.95-284.10 and the newer one,
+284.10-285.03 *SOS*
+285.37-286.51 The ship that answered
+286.51-287.74 was the *Carpathia*,
+287.74-290.04 about 100 kilometres away
+290.04-290.74 She raced through
+290.74-291.09 the ice
+291.09-292.13 at full speed,
+292.13-292.77 but it still took
+292.77-293.26 her more than
+293.26-294.88 three hours to arrive
+295.19-295.67 By then,
+295.67-297.50 the *Titanic* was gone
+297.50-298.31 The *Carpathia* picked
+298.31-299.79 up about 700 survivors
+299.79-300.88 from the lifeboats
+301.47-302.14 Another ship,
+302.14-303.28 the *Californian*,
+303.28-304.08 was much closer
+304.08-305.39 Her crew even saw
+305.39-307.14 rockets in the sky
+307.14-308.10 But her only radio
+308.10-309.28 operator had switched off
+309.28-309.82 his set
+309.82-310.86 and gone to bed
+311.25-312.28 After that night,
+312.28-313.63 the rules changed
+313.63-314.49 passenger ships had
+314.49-315.21 to keep a radio
+315.21-316.61 watch 24 hours
+316.61-317.33 a day
+317.93-318.59 Today,
+318.59-319.55 a sinking ship doesn't
+319.55-320.21 even need someone
+320.21-321.45 to press a button
+321.45-322.42 A small emergency
+322.42-323.77 beacon floats free,
+323.77-324.79 switches itself on,
+324.79-325.95 and sends the ship's
+325.95-327.01 position to satellites
+327.01-328.03 within minutes
+329.19-330.48 A ship is designed
+330.48-331.28 to be supported
+331.28-332.29 by water along
+332.29-333.66 its whole length
+333.66-334.58 When the front fills
+334.58-335.75 with water and sinks,
+335.75-336.85 the back
+336.85-338.41 rises into the air
+338.76-340.45 Now tens of thousands
+340.45-341.55 of tons of steel
+341.55-342.16 are hanging
+342.16-343.57 with nothing beneath them
+344.07-345.41 The hull bends,
+345.41-346.40 like a long ruler
+346.40-348.02 held by one end
+348.02-348.48 The steel
+348.48-349.21 at the top
+349.21-350.24 is stretched,
+350.24-350.65 the steel
+350.65-351.52 at the bottom
+351.52-352.50 is crushed
+353.06-353.73 For decades,
+353.73-355.12 people argued about whether
+355.12-356.28 the *Titanic* sank
+356.28-357.46 in one piece
+357.92-359.24 In 1985,
+359.24-360.15 the wreck was found
+360.15-362.45 almost four kilometres deep
+362.45-362.65 It was
+362.65-364.07 in *two main pieces*,
+364.07-364.52 lying about
+364.52-366.14 600 metres apart
+366.59-367.44 The stern had lifted
+367.44-368.05 so high
+368.05-369.02 that the hull simply
+369.02-370.05 tore in half near
+370.05-370.98 the surface
+371.35-372.47 Modern ships are checked
+372.47-373.11 for exactly
+373.11-374.49 this kind of bending
+374.49-375.92 Engineers calculate how
+375.92-376.82 the hull will flex
+376.82-377.63 in waves,
+377.63-378.41 in storms,
+378.41-379.30 and even when part
+379.30-380.34 of it is flooded
+382.34-383.19 Many people believe
+383.19-384.38 a sinking ship pulls
+384.38-386.16 swimmers down with it
+386.16-386.79 The reality
+386.79-388.18 is less dramatic
+388.18-389.54 Survivors accounts suggest
+389.54-390.27 the suction
+390.27-391.18 from a large sinking
+391.18-392.47 ship is much weaker
+392.47-393.67 than the movies show
+394.04-395.27 The Titanic's chief baker,
+395.27-396.23 Charles *Joughin*,
+396.23-396.96 said he rode
+396.96-397.56 the stern as
+397.56-398.31 it went under,
+398.31-399.58 stepped into the water,
+399.58-400.37 and barely got
+400.37-401.51 his head wet
+401.51-402.27 The bigger danger
+402.27-403.59 is what comes up
+403.98-405.55 Air trapped inside escapes
+405.55-406.92 in violent bursts,
+406.92-408.13 and loose debris shoots
+408.13-409.21 to the surface
+409.60-410.18 Below,
+410.18-411.90 the ship keeps falling
+411.90-413.05 As it goes deeper,
+413.05-414.14 pockets of air still
+414.14-415.88 trapped inside are squeezed
+415.88-417.31 by the rising pressure,
+417.31-417.97 until some of them
+417.97-419.40 collapse with enough force
+419.40-420.76 to buckle steel
+421.07-421.84 Behind it,
+421.84-423.29 a trail of coal,
+423.29-425.15 dishes, shoes and pieces
+425.15-425.89 of the ship
+425.89-427.84 spread across the seabed
+427.84-428.67 Today it's called
+428.67-429.81 the *debris field*,
+429.81-430.41 and it covers
+430.41-431.31 the seabed between
+431.31-432.08 the two halves
+432.08-433.33 and far beyond them
+433.75-434.57 The *Titanic* fell
+434.57-435.48 for several minutes
+435.48-437.15 before hitting the seabed,
+437.15-437.98 and the stern was
+437.98-439.07 badly torn apart
+439.07-439.97 on the way down
+439.97-441.21 and on impact
+442.37-443.16 For most people
+443.16-444.09 in a sinking,
+444.09-444.74 the ship isn't
+444.74-445.73 what kills them
+445.73-446.98 The water is
+446.98-447.49 The sea
+447.49-447.92 on the night
+447.92-449.10 the *Titanic* sank
+449.10-449.43 was about
+449.43-451.37 −2 degrees Celsius
+451.37-451.90 Salt water
+451.90-452.25 can stay
+452.25-453.53 liquid below zero
+454.01-455.36 Experts describe cold water
+455.36-456.57 in three stages,
+456.57-457.72 called the *one*, *ten*,
+457.72-458.72 *one* rule
+459.15-459.63 One minute
+459.63-460.57 of *cold shock*,
+460.57-462.08 when you gasp uncontrollably
+462.08-463.71 and can inhale water
+463.71-464.51 About ten minutes
+464.51-465.44 of useful movement,
+465.44-466.28 before your muscles
+466.28-467.98 stop working properly
+467.98-468.66 And up to about
+468.66-469.59 one hour before you
+469.59-471.50 lose consciousness from *hypothermia*
+472.02-472.69 That's why getting out
+472.69-473.56 of the water matters
+473.56-475.21 more than anything else
+475.21-476.18 On the *Titanic*,
+476.18-477.09 the lifeboats were
+477.09-478.21 the difference between life
+478.21-479.50 and death
+479.50-480.13 There were only 20
+480.13-480.66 of them,
+480.66-481.70 for more than 2,000
+481.70-482.36 two hundred people
+482.36-483.20 on board
+483.59-483.86 More than
+483.86-485.76 1,500 people died
+487.75-488.87 The *Titanic* changed
+488.87-489.22 the rules
+489.22-490.11 of the sea
+490.48-491.80 In 1914,
+491.80-492.78 nations signed the first
+492.78-493.93 International Convention
+493.93-494.54 for the Safety
+494.54-495.67 of Life at Sea,
+495.67-496.89 known as *SOLAS*
+497.21-498.48 It required lifeboat space
+498.48-499.81 for everyone on board,
+499.81-500.33 and a radio
+500.33-501.67 watch around the clock
+502.35-502.96 Today,
+502.96-503.96 ships must be designed
+503.96-504.86 to stay afloat even
+504.86-506.57 when several compartments flood
+506.95-508.68 Many have double hulls
+508.68-509.76 After disasters like
+509.76-510.54 the Herald of Free
+510.54-512.32 Enterprise and the *Estonia*,
+512.32-513.41 car ferries got stricter
+513.41-514.54 rules to stop water
+514.54-515.12 from spreading
+515.12-516.33 across their decks
+516.70-517.99 Life rafts now launch
+517.99-519.14 and inflate by themselves
+519.14-519.54 if a ship
+519.54-520.73 sinks too fast
+521.53-522.67 Thousands of ships cross
+522.67-524.02 the oceans every day,
+524.02-524.88 and losses of large
+524.88-525.83 ships are now far
+525.83-526.61 rarer than they were
+526.61-527.62 a century ago
+528.50-529.96 Ships still sink
+530.32-530.81 But the moment
+530.81-531.90 a hull is breached
+531.90-532.46 is no longer
+532.46-532.67 the end
+532.67-533.53 of the story
+533.90-534.39 It's the beginning
+534.39-535.29 of a *rescue*

@@ -1,0 +1,90 @@
+==== 01 — ONE SQUARE METRE ====
+A ship made of fifty-two thousand tons of steel can float for years.
+Then a hole smaller than a dining table can send it to the bottom in under three hours.
+That's what happened to the Titanic. Investigators later estimated that the total opening in her hull was only about one square metre, spread along thin gashes in the plates.
+So how does something that small beat something that big?
+To understand it, we need to know three things: why a ship floats, how water gets inside, and the exact moment when floating stops being possible.
+
+==== 02 — WHY STEEL FLOATS ====
+Drop a steel bolt in water, and it sinks. Shape that same steel into a hull, and it floats.
+The rule behind this is more than two thousand years old. It's called Archimedes principle.
+Anything in water is pushed upward by a force equal to the weight of the water it pushes aside.
+A ship is mostly empty space. Steel on the outside, air on the inside. So it can push aside a huge amount of water while weighing much less than that water.
+The ship sinks deeper until the water it displaces weighs exactly as much as the ship. Then it stops. That's floating.
+It works the same way for a small fishing boat and for an aircraft carrier weighing one hundred thousand tons. The bigger the ship, the more water it has to push aside.
+The part of the hull still above the waterline is the ship's safety reserve. Engineers call it reserve buoyancy.
+That's why cargo ships have a mark painted on their side, called a load line. It shows how deep the ship is allowed to sit in the water. Load the ship until that mark goes under, and you are spending the safety reserve before the journey even starts.
+Every ton of water that gets inside eats away at that reserve.
+
+==== 03 — WALLS INSIDE THE SHIP ====
+Water entering through a hole doesn't trickle. It's pushed in by the pressure of the sea, and the deeper the hole, the harder it pushes.
+Even a small opening a few metres below the waterline can let in hundreds of tons of water in minutes. Pumps can slow it down, but they rarely win.
+And as the ship gets heavier, it sits lower. The hole goes deeper, the pressure rises, and the water comes in even faster.
+So engineers divide the hull with watertight walls called bulkheads, like an ice cube tray. If one section floods, the others stay dry.
+The Titanic had sixteen of these compartments. She could stay afloat with her first four flooded.
+The iceberg opened at least five.
+And her bulkheads didn't reach all the way to the top. As the bow sank lower, water spilled over each wall into the next compartment, one after another.
+From that moment, the ship was not going to survive. It was only a question of time.
+
+==== 04 — THE TIPPING POINT ====
+Not every ship goes down slowly, bow first. Some roll over in seconds.
+That depends on stability. Every ship has a center of gravity, where its weight pulls down, and a center of buoyancy, where the water pushes up.
+When a ship leans, the push from the water moves to the low side and rolls it back upright. Like a weighted toy that always stands up again.
+But loose water inside the ship breaks this. When the ship leans, the water rushes to the low side too, and its weight pushes the ship further over. This is called the free surface effect.
+Car ferries are especially vulnerable, because they have one huge open deck.
+In nineteen eighty-seven, the Herald of Free Enterprise left port with her bow doors open. Water poured onto the car deck, and she rolled over in about ninety seconds. One hundred ninety-three people died.
+
+==== 05 — WHY LIFEBOATS FAIL ====
+Having lifeboats is not the same as being able to use them.
+Lifeboats hang on the sides of the ship. When the ship leans too far, the boats on the low side swing out over the water, away from the deck. On the high side, they swing back and get stuck against the hull.
+Today, rules require lifeboats to launch even when a ship is leaning twenty degrees. Beyond that, launching gets harder with every degree.
+In nineteen ninety-four, the car ferry Estonia sank in a storm in the Baltic Sea. Her bow door broke open, water flooded the car deck, and she leaned over so fast that most lifeboats could never be launched.
+Eight hundred and fifty-two people died. Only one hundred and thirty-seven survived.
+Power matters too. On the Titanic, the engineers stayed below to keep the generators running, so the lights and the radio worked almost until the end. None of those engineers survived.
+
+==== 06 — THE CALL FOR HELP ====
+When a ship is sinking, the most important question is simple: does anyone know?
+In nineteen twelve, radio at sea was still new. The Titanic's operators sent distress calls for help, using both the old signal, C Q D, and the newer one, S O S.
+The ship that answered was the Carpathia, about one hundred kilometres away. She raced through the ice at full speed, but it still took her more than three hours to arrive.
+By then, the Titanic was gone. The Carpathia picked up about seven hundred survivors from the lifeboats.
+Another ship, the Californian, was much closer. Her crew even saw rockets in the sky. But her only radio operator had switched off his set and gone to bed.
+After that night, the rules changed: passenger ships had to keep a radio watch twenty-four hours a day.
+Today, a sinking ship doesn't even need someone to press a button. A small emergency beacon floats free, switches itself on, and sends the ship's position to satellites within minutes.
+
+==== 07 — WHEN THE HULL BREAKS ====
+A ship is designed to be supported by water along its whole length.
+When the front fills with water and sinks, the back rises into the air. Now tens of thousands of tons of steel are hanging with nothing beneath them.
+The hull bends, like a long ruler held by one end. The steel at the top is stretched, the steel at the bottom is crushed.
+For decades, people argued about whether the Titanic sank in one piece.
+In nineteen eighty-five, the wreck was found almost four kilometres deep. It was in two main pieces, lying about six hundred metres apart.
+The stern had lifted so high that the hull simply tore in half near the surface.
+Modern ships are checked for exactly this kind of bending. Engineers calculate how the hull will flex in waves, in storms, and even when part of it is flooded.
+
+==== 08 — THE WAY DOWN ====
+Many people believe a sinking ship pulls swimmers down with it.
+The reality is less dramatic. Survivors accounts suggest the suction from a large sinking ship is much weaker than the movies show.
+The Titanic's chief baker, Charles Joughin, said he rode the stern as it went under, stepped into the water, and barely got his head wet.
+The bigger danger is what comes up. Air trapped inside escapes in violent bursts, and loose debris shoots to the surface.
+Below, the ship keeps falling. As it goes deeper, pockets of air still trapped inside are squeezed by the rising pressure, until some of them collapse with enough force to buckle steel.
+Behind it, a trail of coal, dishes, shoes and pieces of the ship spread across the seabed. Today it's called the debris field, and it covers the seabed between the two halves and far beyond them.
+The Titanic fell for several minutes before hitting the seabed, and the stern was badly torn apart on the way down and on impact.
+
+==== 09 — THE REAL KILLER ====
+For most people in a sinking, the ship isn't what kills them. The water is.
+The sea on the night the Titanic sank was about minus two degrees Celsius. Salt water can stay liquid below zero.
+Experts describe cold water in three stages, called the one, ten, one rule.
+One minute of cold shock, when you gasp uncontrollably and can inhale water.
+About ten minutes of useful movement, before your muscles stop working properly.
+And up to about one hour before you lose consciousness from hypothermia.
+That's why getting out of the water matters more than anything else.
+On the Titanic, the lifeboats were the difference between life and death. There were only twenty of them, for more than two thousand two hundred people on board.
+More than one thousand five hundred people died.
+
+==== 10 — WHY SHIPS RARELY SINK NOW ====
+The Titanic changed the rules of the sea.
+In nineteen fourteen, nations signed the first International Convention for the Safety of Life at Sea, known as solas. It required lifeboat space for everyone on board, and a radio watch around the clock.
+Today, ships must be designed to stay afloat even when several compartments flood. Many have double hulls.
+After disasters like the Herald of Free Enterprise and the Estonia, car ferries got stricter rules to stop water from spreading across their decks.
+Life rafts now launch and inflate by themselves if a ship sinks too fast. Thousands of ships cross the oceans every day, and losses of large ships are now far rarer than they were a century ago.
+Ships still sink. But the moment a hull is breached is no longer the end of the story.
+It's the beginning of a rescue.

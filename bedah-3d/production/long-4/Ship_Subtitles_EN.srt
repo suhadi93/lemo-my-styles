@@ -1,0 +1,496 @@
+1
+00:00:00,400 --> 00:00:05,109
+A ship made of fifty-two thousand tons of steel can float for years.
+
+2
+00:00:05,339 --> 00:00:10,490
+Then a hole smaller than a dining table can send it to the bottom in under three hours.
+
+3
+00:00:10,800 --> 00:00:12,580
+That's what happened to the Titanic.
+
+4
+00:00:12,820 --> 00:00:20,530
+Investigators later estimated that the total opening in her hull was only about one square metre, spread along thin gashes in the plates.
+
+5
+00:00:20,899 --> 00:00:24,910
+So how does something that small beat something that big?
+
+6
+00:00:25,239 --> 00:00:34,570
+To understand it, we need to know three things: why a ship floats, how water gets inside, and the exact moment when floating stops being possible.
+
+7
+00:00:36,740 --> 00:00:39,479
+Drop a steel bolt in water, and it sinks.
+
+8
+00:00:39,740 --> 00:00:43,029
+Shape that same steel into a hull, and it floats.
+
+9
+00:00:43,409 --> 00:00:46,070
+The rule behind this is more than two thousand years old.
+
+10
+00:00:46,119 --> 00:00:48,070
+It's called Archimedes' principle.
+
+11
+00:00:48,409 --> 00:00:53,739
+Anything in water is pushed upward by a force equal to the weight of the water it pushes aside.
+
+12
+00:00:54,170 --> 00:00:56,200
+A ship is mostly empty space.
+
+13
+00:00:56,250 --> 00:00:58,789
+Steel on the outside, air on the inside.
+
+14
+00:00:58,969 --> 00:01:03,379
+So it can push aside a huge amount of water while weighing much less than that water.
+
+15
+00:01:03,759 --> 00:01:08,210
+The ship sinks deeper until the water it displaces weighs exactly as much as the ship.
+
+16
+00:01:08,260 --> 00:01:09,530
+Then it stops.
+
+17
+00:01:09,870 --> 00:01:10,789
+That's floating.
+
+18
+00:01:11,129 --> 00:01:16,459
+It works the same way for a small fishing boat and for an aircraft carrier weighing one hundred thousand tons.
+
+19
+00:01:16,640 --> 00:01:19,609
+The bigger the ship, the more water it has to push aside.
+
+20
+00:01:20,359 --> 00:01:24,060
+The part of the hull still above the waterline is the ship's safety reserve.
+
+21
+00:01:24,170 --> 00:01:26,349
+Engineers call it reserve buoyancy.
+
+22
+00:01:26,829 --> 00:01:30,429
+That's why cargo ships have a mark painted on their side, called a load line.
+
+23
+00:01:30,549 --> 00:01:33,269
+It shows how deep the ship is allowed to sit in the water.
+
+24
+00:01:33,680 --> 00:01:39,099
+Load the ship until that mark goes under, and you are spending the safety reserve before the journey even starts.
+
+25
+00:01:39,769 --> 00:01:42,969
+Every ton of water that gets inside eats away at that reserve.
+
+26
+00:01:44,379 --> 00:01:47,060
+Water entering through a hole doesn't trickle.
+
+27
+00:01:47,299 --> 00:01:52,459
+It's pushed in by the pressure of the sea, and the deeper the hole, the harder it pushes.
+
+28
+00:01:53,269 --> 00:01:58,950
+Even a small opening a few metres below the waterline can let in hundreds of tons of water in minutes.
+
+29
+00:01:59,370 --> 00:02:02,329
+Pumps can slow it down, but they rarely win.
+
+30
+00:02:02,730 --> 00:02:05,409
+And as the ship gets heavier, it sits lower.
+
+31
+00:02:05,810 --> 00:02:10,560
+The hole goes deeper, the pressure rises, and the water comes in even faster.
+
+32
+00:02:11,080 --> 00:02:16,270
+So engineers divide the hull with watertight walls called bulkheads, like an ice cube tray.
+
+33
+00:02:16,629 --> 00:02:19,290
+If one section floods, the others stay dry.
+
+34
+00:02:20,139 --> 00:02:22,920
+The Titanic had sixteen of these compartments.
+
+35
+00:02:23,110 --> 00:02:25,510
+She could stay afloat with her first four flooded.
+
+36
+00:02:26,189 --> 00:02:28,500
+The iceberg opened at least five.
+
+37
+00:02:29,180 --> 00:02:31,760
+And her bulkheads didn't reach all the way to the top.
+
+38
+00:02:31,939 --> 00:02:37,689
+As the bow sank lower, water spilled over each wall into the next compartment, one after another.
+
+39
+00:02:38,090 --> 00:02:40,680
+From that moment, the ship was not going to survive.
+
+40
+00:02:40,990 --> 00:02:42,270
+It was only a question of time.
+
+41
+00:02:44,919 --> 00:02:47,730
+Not every ship goes down slowly, bow first.
+
+42
+00:02:48,039 --> 00:02:49,880
+Some roll over in seconds.
+
+43
+00:02:50,129 --> 00:02:51,760
+That depends on stability.
+
+44
+00:02:52,340 --> 00:02:58,820
+Every ship has a center of gravity, where its weight pulls down, and a center of buoyancy, where the water pushes up.
+
+45
+00:02:59,650 --> 00:03:04,400
+When a ship leans, the push from the water moves to the low side and rolls it back upright.
+
+46
+00:03:04,710 --> 00:03:07,140
+Like a weighted toy that always stands up again.
+
+47
+00:03:07,319 --> 00:03:10,180
+But loose water inside the ship breaks this.
+
+48
+00:03:10,639 --> 00:03:16,120
+When the ship leans, the water rushes to the low side too, and its weight pushes the ship further over.
+
+49
+00:03:16,330 --> 00:03:18,450
+This is called the free surface effect.
+
+50
+00:03:19,129 --> 00:03:23,800
+Car ferries are especially vulnerable, because they have one huge open deck.
+
+51
+00:03:24,280 --> 00:03:28,840
+In 1987, the Herald of Free Enterprise left port with her bow doors open.
+
+52
+00:03:29,259 --> 00:03:33,320
+Water poured onto the car deck, and she rolled over in about ninety seconds.
+
+53
+00:03:33,759 --> 00:03:35,560
+One hundred and ninety-three people died.
+
+54
+00:03:36,770 --> 00:03:39,750
+Having lifeboats is not the same as being able to use them.
+
+55
+00:03:40,060 --> 00:03:42,089
+Lifeboats hang on the sides of the ship.
+
+56
+00:03:42,139 --> 00:03:47,400
+When the ship leans too far, the boats on the low side swing out over the water, away from the deck.
+
+57
+00:03:47,620 --> 00:03:51,170
+On the high side, they swing back and get stuck against the hull.
+
+58
+00:03:51,610 --> 00:03:56,310
+Today, rules require lifeboats to launch even when a ship is leaning twenty degrees.
+
+59
+00:03:56,430 --> 00:03:59,490
+Beyond that, launching gets harder with every degree.
+
+60
+00:04:00,039 --> 00:04:04,620
+In 1994, the car ferry Estonia sank in a storm in the Baltic Sea.
+
+61
+00:04:04,830 --> 00:04:11,640
+Her bow door broke open, water flooded the car deck, and she leaned over so fast that most lifeboats could never be launched.
+
+62
+00:04:11,960 --> 00:04:13,969
+Eight hundred and fifty-two people died.
+
+63
+00:04:14,099 --> 00:04:16,389
+Only one hundred and thirty-seven survived.
+
+64
+00:04:16,750 --> 00:04:18,180
+Power matters too.
+
+65
+00:04:18,370 --> 00:04:24,980
+On the Titanic, the engineers stayed below to keep the generators running, so the lights and the radio worked almost until the end.
+
+66
+00:04:25,300 --> 00:04:27,120
+None of those engineers survived.
+
+67
+00:04:29,230 --> 00:04:34,230
+When a ship is sinking, the most important question is simple: does anyone know?
+
+68
+00:04:34,800 --> 00:04:37,569
+In 1912, radio at sea was still new.
+
+69
+00:04:37,889 --> 00:04:45,030
+The Titanic's operators sent distress calls for help, using both the old signal, C Q D, and the newer one, S O S.
+
+70
+00:04:45,420 --> 00:04:49,800
+The ship that answered was the Carpathia, about one hundred kilometres away.
+
+71
+00:04:50,089 --> 00:04:54,879
+She raced through the ice at full speed, but it still took her more than three hours to arrive.
+
+72
+00:04:55,240 --> 00:04:57,220
+By then, the Titanic was gone.
+
+73
+00:04:57,550 --> 00:05:00,879
+The Carpathia picked up about seven hundred survivors from the lifeboats.
+
+74
+00:05:01,519 --> 00:05:04,079
+Another ship, the Californian, was much closer.
+
+75
+00:05:04,129 --> 00:05:06,949
+Her crew even saw rockets in the sky.
+
+76
+00:05:07,189 --> 00:05:10,860
+But her only radio operator had switched off his set and gone to bed.
+
+77
+00:05:11,300 --> 00:05:17,329
+After that night, the rules changed: passenger ships had to keep a radio watch twenty-four hours a day.
+
+78
+00:05:17,980 --> 00:05:21,340
+Today, a sinking ship doesn't even need someone to press a button.
+
+79
+00:05:21,500 --> 00:05:28,030
+A small emergency beacon floats free, switches itself on, and sends the ship's position to satellites within minutes.
+
+80
+00:05:29,240 --> 00:05:33,480
+A ship is designed to be supported by water along its whole length.
+
+81
+00:05:33,709 --> 00:05:38,410
+When the front fills with water and sinks, the back rises into the air.
+
+82
+00:05:38,810 --> 00:05:43,569
+Now tens of thousands of tons of steel are hanging with nothing beneath them.
+
+83
+00:05:44,120 --> 00:05:47,770
+The hull bends, like a long ruler held by one end.
+
+84
+00:05:48,069 --> 00:05:52,500
+The steel at the top is stretched, the steel at the bottom is crushed.
+
+85
+00:05:53,110 --> 00:05:57,460
+For decades, people argued about whether the Titanic sank in one piece.
+
+86
+00:05:57,970 --> 00:06:02,189
+In 1985, the wreck was found almost four kilometres deep.
+
+87
+00:06:02,500 --> 00:06:06,139
+It was in two main pieces, lying about six hundred metres apart.
+
+88
+00:06:06,639 --> 00:06:10,980
+The stern had lifted so high that the hull simply tore in half near the surface.
+
+89
+00:06:11,399 --> 00:06:14,360
+Modern ships are checked for exactly this kind of bending.
+
+90
+00:06:14,540 --> 00:06:20,340
+Engineers calculate how the hull will flex in waves, in storms, and even when part of it is flooded.
+
+91
+00:06:22,389 --> 00:06:25,920
+Many people believe a sinking ship pulls swimmers down with it.
+
+92
+00:06:26,209 --> 00:06:28,100
+The reality is less dramatic.
+
+93
+00:06:28,230 --> 00:06:33,670
+Survivors' accounts suggest the suction from a large sinking ship is much weaker than the movies show.
+
+94
+00:06:34,089 --> 00:06:41,270
+The Titanic's chief baker, Charles Joughin, said he rode the stern as it went under, stepped into the water, and barely got his head wet.
+
+95
+00:06:41,560 --> 00:06:43,590
+The bigger danger is what comes up.
+
+96
+00:06:44,029 --> 00:06:49,210
+Air trapped inside escapes in violent bursts, and loose debris shoots to the surface.
+
+97
+00:06:49,649 --> 00:06:51,600
+Below, the ship keeps falling.
+
+98
+00:06:51,949 --> 00:07:00,759
+As it goes deeper, pockets of air still trapped inside are squeezed by the rising pressure, until some of them collapse with enough force to buckle steel.
+
+99
+00:07:01,120 --> 00:07:07,550
+Behind it, a trail of coal, dishes, shoes and pieces of the ship spread across the seabed.
+
+100
+00:07:07,889 --> 00:07:13,329
+Today it's called the debris field, and it covers the seabed between the two halves and far beyond them.
+
+101
+00:07:13,800 --> 00:07:21,210
+The Titanic fell for several minutes before hitting the seabed, and the stern was badly torn apart on the way down and on impact.
+
+102
+00:07:22,420 --> 00:07:25,729
+For most people in a sinking, the ship isn't what kills them.
+
+103
+00:07:25,779 --> 00:07:26,829
+The water is.
+
+104
+00:07:27,029 --> 00:07:31,220
+The sea on the night the Titanic sank was about minus two degrees Celsius.
+
+105
+00:07:31,420 --> 00:07:33,530
+Salt water can stay liquid below zero.
+
+106
+00:07:34,060 --> 00:07:38,720
+Experts describe cold water in three stages, called the one, ten, one rule.
+
+107
+00:07:39,199 --> 00:07:43,449
+One minute of cold shock, when you gasp uncontrollably and can inhale water.
+
+108
+00:07:43,759 --> 00:07:47,699
+About ten minutes of useful movement, before your muscles stop working properly.
+
+109
+00:07:48,029 --> 00:07:51,500
+And up to about one hour before you lose consciousness from hypothermia.
+
+110
+00:07:52,069 --> 00:07:54,990
+That's why getting out of the water matters more than anything else.
+
+111
+00:07:55,259 --> 00:07:59,290
+On the Titanic, the lifeboats were the difference between life and death.
+
+112
+00:07:59,550 --> 00:08:03,199
+There were only twenty of them, for more than two thousand two hundred people on board.
+
+113
+00:08:03,639 --> 00:08:05,759
+More than one thousand five hundred people died.
+
+114
+00:08:07,800 --> 00:08:10,110
+The Titanic changed the rules of the sea.
+
+115
+00:08:10,529 --> 00:08:16,889
+In 1914, nations signed the first International Convention for the Safety of Life at Sea, known as SOLAS.
+
+116
+00:08:17,259 --> 00:08:21,670
+It required lifeboat space for everyone on board, and a radio watch around the clock.
+
+117
+00:08:22,399 --> 00:08:26,569
+Today, ships must be designed to stay afloat even when several compartments flood.
+
+118
+00:08:27,000 --> 00:08:28,400
+Many have double hulls.
+
+119
+00:08:28,730 --> 00:08:36,329
+After disasters like the Herald of Free Enterprise and the Estonia, car ferries got stricter rules to stop water from spreading across their decks.
+
+120
+00:08:36,750 --> 00:08:40,729
+Life rafts now launch and inflate by themselves if a ship sinks too fast.
+
+121
+00:08:41,580 --> 00:08:47,620
+Thousands of ships cross the oceans every day, and losses of large ships are now far rarer than they were a century ago.
+
+122
+00:08:48,549 --> 00:08:49,959
+Ships still sink.
+
+123
+00:08:50,370 --> 00:08:53,529
+But the moment a hull is breached is no longer the end of the story.
+
+124
+00:08:53,950 --> 00:08:55,490
+It's the beginning of a rescue.
+

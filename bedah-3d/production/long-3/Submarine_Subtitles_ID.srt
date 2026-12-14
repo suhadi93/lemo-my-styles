@@ -1,0 +1,452 @@
+1
+00:00:00,400 --> 00:00:02,699
+18 Juni 2023.
+
+2
+00:00:02,779 --> 00:00:07,419
+Sebuah kapal selam kecil bernama Titan sedang menyelam menuju bangkai kapal Titanic.
+
+3
+00:00:07,469 --> 00:00:08,990
+Ada lima orang di dalamnya.
+
+4
+00:00:09,859 --> 00:00:14,810
+Di kedalaman sekitar 3.300 meter, ia mengirim pesan teks singkat ke kapal di permukaan.
+
+5
+00:00:14,960 --> 00:00:16,370
+Lalu, tidak ada apa-apa lagi.
+
+6
+00:00:16,480 --> 00:00:17,629
+Tidak ada pesan lagi.
+
+7
+00:00:17,699 --> 00:00:18,750
+Tidak ada pelacakan lagi.
+
+8
+00:00:18,879 --> 00:00:20,230
+Hanya sunyi.
+
+9
+00:00:20,699 --> 00:00:24,060
+Empat hari kemudian, kepingannya ditemukan di dasar laut.
+
+10
+00:00:24,390 --> 00:00:27,839
+Jadi, apa yang sebenarnya terjadi saat kapal selam menyelam terlalu dalam?
+
+11
+00:00:27,980 --> 00:00:32,719
+Bagaimana kendaraan yang dibuat untuk bertahan di laut bisa hancur dalam sepersekian detik?
+
+12
+00:00:32,939 --> 00:00:37,289
+Dan bagaimana sebagian awak yang terjebak di dasar laut masih bisa pulang dengan selamat?
+
+13
+00:00:37,640 --> 00:00:40,009
+Untuk memahaminya, kita perlu melihat ke dalam.
+
+14
+00:00:40,920 --> 00:00:44,559
+Kapal selam menyelam menggunakan tangki besar yang disebut tangki pemberat (ballast).
+
+15
+00:00:44,719 --> 00:00:47,909
+Di permukaan, tangki itu berisi udara, jadi kapal mengapung.
+
+16
+00:00:48,280 --> 00:00:53,029
+Buka katupnya, air laut masuk deras, kapal makin berat, dan ia tenggelam.
+
+17
+00:00:53,450 --> 00:00:58,399
+Untuk naik lagi, awak meniupkan udara bertekanan tinggi ke tangki dan mendorong airnya keluar.
+
+18
+00:00:58,850 --> 00:01:00,789
+Tapi menyelam ada harganya.
+
+19
+00:01:01,240 --> 00:01:05,289
+Setiap 10 meter air laut menambah tekanan sekitar satu atmosfer.
+
+20
+00:01:05,480 --> 00:01:11,340
+Di kedalaman 100 meter, air menekan lambung kapal 11 kali lebih kuat daripada udara yang Anda hirup sekarang.
+
+21
+00:01:11,780 --> 00:01:17,619
+Di kedalaman 3.300 meter, tekanannya lebih dari 300 kilogram di setiap sentimeter persegi.
+
+22
+00:01:18,030 --> 00:01:21,009
+Itu seperti menumpuk sebuah mobil kecil di atas selembar perangko.
+
+23
+00:01:21,640 --> 00:01:27,420
+Satu-satunya yang menahan lautan adalah lambung tekan: tabung tebal dari baja, atau bahan yang lebih kuat.
+
+24
+00:01:27,790 --> 00:01:29,200
+Semuanya bergantung padanya.
+
+25
+00:01:30,109 --> 00:01:33,039
+Setiap kapal selam militer punya kedalaman uji.
+
+26
+00:01:33,299 --> 00:01:36,649
+Itulah kedalaman terdalam yang diizinkan dalam tugas normal.
+
+27
+00:01:37,079 --> 00:01:41,519
+Jauh di bawahnya ada angka yang tak ingin dicapai siapa pun: kedalaman hancur.
+
+28
+00:01:42,030 --> 00:01:44,250
+Di situlah lambung kapal diperkirakan akan jebol.
+
+29
+00:01:45,010 --> 00:01:48,879
+Jarak antara keduanya adalah batas aman, yang sengaja dibuat.
+
+30
+00:01:49,530 --> 00:01:52,719
+Tapi batas aman hanya berfungsi jika lambungnya sempurna.
+
+31
+00:01:53,230 --> 00:01:54,349
+Satu lasan yang lemah.
+
+32
+00:01:54,439 --> 00:01:55,530
+Satu pipa yang retak.
+
+33
+00:01:55,769 --> 00:01:58,920
+Bahan yang perlahan melemah setelah banyak penyelaman.
+
+34
+00:01:59,379 --> 00:02:01,869
+Semua itu bisa membuat kedalaman hancur makin dekat.
+
+35
+00:02:02,560 --> 00:02:05,989
+Dan saat lambung jebol di kedalaman besar, ia tidak bocor perlahan.
+
+36
+00:02:06,430 --> 00:02:07,840
+Ia runtuh ke dalam.
+
+37
+00:02:08,060 --> 00:02:08,990
+Sekaligus.
+
+38
+00:02:09,430 --> 00:02:12,950
+Udara di dalamnya tertekan begitu cepat hingga menjadi sangat panas.
+
+39
+00:02:13,379 --> 00:02:14,689
+Ini disebut implosi.
+
+40
+00:02:15,050 --> 00:02:17,420
+Dan semuanya berakhir dalam sepersekian detik.
+
+41
+00:02:18,539 --> 00:02:20,770
+10 April 1963.
+
+42
+00:02:21,159 --> 00:02:25,550
+Kapal selam nuklir Amerika, Thresher, sedang menjalani uji selam dalam di Samudra Atlantik.
+
+43
+00:02:25,800 --> 00:02:28,450
+Di dalamnya ada 129 orang.
+
+44
+00:02:29,250 --> 00:02:32,580
+Di dekat kedalaman ujinya, kapal melaporkan masalah kecil.
+
+45
+00:02:33,129 --> 00:02:38,980
+Penyelidik kemudian menyimpulkan sebuah sambungan pipa kemungkinan besar jebol dan air laut menyembur ke ruang mesin.
+
+46
+00:02:39,500 --> 00:02:40,900
+Reaktor mati.
+
+47
+00:02:41,020 --> 00:02:42,640
+Kapal kehilangan tenaga penggerak.
+
+48
+00:02:43,110 --> 00:02:47,420
+Awak mencoba tiupan darurat, udara bertekanan tinggi ke tangki pemberat.
+
+49
+00:02:47,800 --> 00:02:51,890
+Tapi uap air di sistem udara membeku menjadi es dan menyumbat alirannya.
+
+50
+00:02:52,500 --> 00:02:53,960
+Thresher terus tenggelam.
+
+51
+00:02:54,569 --> 00:02:57,340
+Ia melewati kedalaman hancurnya dan pecah.
+
+52
+00:02:58,129 --> 00:02:59,260
+Tidak ada yang selamat.
+
+53
+00:02:59,979 --> 00:03:02,219
+Bencana ini mengubah segalanya.
+
+54
+00:03:02,500 --> 00:03:06,210
+Angkatan Laut AS membuat program keselamatan ketat bernama SUBSAFE.
+
+55
+00:03:06,680 --> 00:03:12,500
+Setiap pipa, setiap lasan, setiap bagian yang menahan air harus diperiksa dan dicatat.
+
+56
+00:03:12,849 --> 00:03:13,860
+Ingat nama itu.
+
+57
+00:03:14,150 --> 00:03:15,310
+Itu penting di bagian akhir.
+
+58
+00:03:16,219 --> 00:03:18,590
+Tapi tidak setiap kapal tenggelam berakhir tragis.
+
+59
+00:03:19,110 --> 00:03:20,830
+Mei 1939.
+
+60
+00:03:20,949 --> 00:03:26,450
+Kapal selam Squalus sedang uji selam di lepas pantai New Hampshire ketika sebuah katup gagal.
+
+61
+00:03:26,729 --> 00:03:28,330
+Bagian belakang kapal kebanjiran.
+
+62
+00:03:28,520 --> 00:03:31,650
+Kapal tenggelam ke dasar, sekitar 70 meter di bawah.
+
+63
+00:03:32,150 --> 00:03:34,750
+26 orang tewas di kompartemen yang kebanjiran.
+
+64
+00:03:35,060 --> 00:03:38,530
+Tapi 33 orang selamat di bagian depan kapal.
+
+65
+00:03:38,689 --> 00:03:39,530
+Kedinginan.
+
+66
+00:03:39,629 --> 00:03:40,510
+Dalam gelap.
+
+67
+00:03:40,819 --> 00:03:42,280
+Udara segar kian menipis.
+
+68
+00:03:43,069 --> 00:03:48,780
+Di atas mereka, Angkatan Laut mencoba sesuatu yang belum pernah dipakai dalam keadaan darurat sungguhan: ruang penyelamat.
+
+69
+00:03:48,949 --> 00:03:50,810
+Bentuknya seperti lonceng selam raksasa.
+
+70
+00:03:50,860 --> 00:03:56,390
+Ruang itu diturunkan dengan kabel, menempel rapat di palka darurat kapal selam, lalu para awak naik ke dalamnya.
+
+71
+00:03:56,909 --> 00:04:04,530
+Dalam empat kali angkut, selama sekitar 13 jam, ruang itu membawa ke-33 orang yang selamat kembali ke permukaan.
+
+72
+00:04:04,889 --> 00:04:09,740
+Itu pertama kalinya dalam sejarah awak kapal selam yang tenggelam diselamatkan dengan cara ini.
+
+73
+00:04:10,650 --> 00:04:12,219
+Agustus 2000.
+
+74
+00:04:12,500 --> 00:04:16,889
+Kapal selam Rusia, Kursk, sedang latihan angkatan laut di Laut Barents.
+
+75
+00:04:17,389 --> 00:04:20,340
+Sebuah torpedo meledak di bagian depan kapal.
+
+76
+00:04:20,899 --> 00:04:24,670
+Sekitar dua menit kemudian, menyusul ledakan yang jauh lebih besar.
+
+77
+00:04:25,069 --> 00:04:29,670
+Kursk tenggelam ke dasar, hanya sekitar 100 meter di bawah.
+
+78
+00:04:30,000 --> 00:04:31,610
+Cukup dangkal untuk diselamatkan.
+
+79
+00:04:32,199 --> 00:04:37,050
+Dan di bagian paling belakang kapal selam, 23 pelaut masih hidup.
+
+80
+00:04:37,629 --> 00:04:42,389
+Salah satunya, seorang perwira bernama Dmitry Kolesnikov, menulis catatan dalam gelap.
+
+81
+00:04:42,910 --> 00:04:45,579
+"23 orang ada di kompartemen kesembilan.
+
+82
+00:04:45,709 --> 00:04:47,509
+Tidak ada dari kami yang bisa mencapai permukaan."
+
+83
+00:04:48,050 --> 00:04:50,460
+Upaya penyelamatan tersendat berhari-hari.
+
+84
+00:04:50,769 --> 00:04:54,449
+Saat penyelam akhirnya membuka palka, kompartemen itu sudah terendam air.
+
+85
+00:04:54,980 --> 00:04:58,009
+Ke-118 orang di dalam kapal tewas.
+
+86
+00:04:58,709 --> 00:05:04,610
+Kursk menunjukkan kenyataan pahit: bahkan di air dangkal, waktulah musuh sesungguhnya.
+
+87
+00:05:05,519 --> 00:05:08,069
+21 April 2021.
+
+88
+00:05:08,420 --> 00:05:15,460
+Kapal selam Indonesia, KRI Nanggala-402, menyelam untuk latihan torpedo di utara Bali.
+
+89
+00:05:16,250 --> 00:05:18,579
+Lalu kontak terputus.
+
+90
+00:05:19,579 --> 00:05:23,259
+Kapal, pesawat, dan bantuan dari beberapa negara ikut mencari.
+
+91
+00:05:23,779 --> 00:05:26,310
+Empat hari kemudian, sonar menemukan bangkainya.
+
+92
+00:05:26,829 --> 00:05:32,210
+Bangkai itu berada di kedalaman 838 meter, jauh lebih dalam dari batas yang pernah dirancang untuknya.
+
+93
+00:05:32,670 --> 00:05:35,079
+Dan terbelah menjadi tiga bagian.
+
+94
+00:05:35,680 --> 00:05:38,069
+Ke-53 awaknya gugur.
+
+95
+00:05:39,079 --> 00:05:43,410
+Indonesia mengenang mereka dengan ungkapan: "On Eternal Patrol", berpatroli untuk selamanya.
+
+96
+00:05:44,069 --> 00:05:47,340
+Kisah mereka menunjukkan arti laut dalam bagi sebuah kapal selam.
+
+97
+00:05:47,790 --> 00:05:50,569
+Di bawah batasnya, tidak ada kesempatan kedua.
+
+98
+00:05:51,040 --> 00:05:52,540
+Tidak bagi lambung terkuat.
+
+99
+00:05:52,839 --> 00:05:54,090
+Tidak bagi awak paling berani.
+
+100
+00:05:55,180 --> 00:05:58,230
+Jadi, apakah kapal selam hanyalah peti mati terapung?
+
+101
+00:05:59,050 --> 00:05:59,819
+Sama sekali tidak.
+
+102
+00:06:01,250 --> 00:06:04,590
+Ingat SUBSAFE, program yang dibuat setelah Thresher?
+
+103
+00:06:05,259 --> 00:06:10,259
+Sejak program itu dimulai, Angkatan Laut AS belum pernah kehilangan satu pun kapal selam yang tersertifikasi di bawahnya.
+
+104
+00:06:11,129 --> 00:06:16,189
+Kapal selam modern membuat oksigen sendiri dari air laut dan membersihkan karbon dioksida dari udara.
+
+105
+00:06:17,250 --> 00:06:18,750
+Para awak berlatih untuk meloloskan diri.
+
+106
+00:06:19,209 --> 00:06:23,189
+Angkatan laut di seluruh dunia menyiagakan sistem penyelamatan yang siap diterbangkan ke mana saja.
+
+107
+00:06:24,120 --> 00:06:24,960
+Dan Titan?
+
+108
+00:06:25,980 --> 00:06:29,290
+Titan tidak pernah diklasifikasi atau disertifikasi oleh lembaga independen.
+
+109
+00:06:30,110 --> 00:06:34,850
+Lambungnya terbuat dari serat karbon, bahan yang bisa melemah setiap kali menyelam dalam.
+
+110
+00:06:36,100 --> 00:06:39,649
+Investigasi Penjaga Pantai AS kemudian menyimpulkan bahwa bencana itu sebenarnya bisa dicegah.
+
+111
+00:06:39,699 --> 00:06:42,920
+Lautan tidak memaafkan kesalahan.
+
+112
+00:06:44,069 --> 00:06:45,579
+Tapi lautan bisa dihormati.
+
+113
+00:06:46,689 --> 00:06:52,459
+Dan setiap aturan yang membuat kapal selam aman hari ini ditulis karena para awak yang tidak pernah pulang.
+
