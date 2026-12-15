@@ -1,0 +1,144 @@
+BEDAH 3D — LONG 5: "What Really Happens If the Power Grid Goes Down?"
+Rekam 3 file saja: 1.wav, 2.wav, 3.wav
+Copy-paste SEMUA teks di antara garis. Jeda sekitar 1 detik di antara paragraf sudah cukup.
+
+==================== REKAMAN 1 (614 kata) ====================
+
+Less than five minutes. That's how close Texas came to a blackout that could have lasted for months.
+
+February fifteenth, 2021. In the early hours of the morning, a winter storm has frozen the entire state. Power plants are failing one after another, and the grid starts to shake. Not the wires. The frequency. The heartbeat of the grid is supposed to stay at sixty cycles per second. Now it is falling.
+
+Operators have one choice left. They cut power to millions of homes, on purpose, in the middle of a freezing night.
+
+So what really happens if the power grid goes down? What fails first? Can hackers really switch off a city? And why is one machine so hard to replace that it can take years?
+
+To find out, we need to look at the biggest machine humans have ever built.
+
+Every time you flip a switch, you're connected to a machine thousands of kilometers wide.
+
+It starts at power plants: gas, coal, nuclear, wind, solar and hydro. Their electricity is pushed up to very high voltage so it can travel far on transmission lines. Then substations step the voltage down, and smaller lines carry it to your street.
+
+The US and Canada mainly run on three big grids: one in the east, one in the west, and Texas on its own.
+
+Here's the part most people never think about. The grid can store very little energy. Electricity has to be made in the same moment it's used.
+
+If demand is bigger than supply, the generators slow down, and the frequency drops below sixty cycles per second. Too far, and power plants disconnect themselves to avoid damage. That makes supply even smaller.
+
+So the grid is a balancing act that never stops. And when the balance breaks, it can break very fast.
+
+August fourteenth, 2003. A hot afternoon in Ohio.
+
+Power lines heat up and sag under heavy load. One by one, several high-voltage lines sag into trees that should have been trimmed, and shut off.
+
+That alone shouldn't be a disaster. But inside the control room of the local utility, the alarm system has a software bug. It freezes. No alarms. The operators don't realize anything is wrong.
+
+As each line fails, its power shifts to the lines next to it. They overload and trip too. Like dominoes.
+
+Then, in a matter of minutes, the failure races across the Northeast. More than two hundred and fifty power plants shut down. About fifty million people in eight US states and Ontario, Canada lose power. New York City goes dark. Subway trains stop in their tunnels.
+
+Some areas got power back within hours. Others waited days.
+
+A tree, a bug, and a few missed warnings.
+
+So imagine the lights go out across a whole region. What actually happens next?
+
+In the first seconds, it's just dark. Traffic lights fail. Some elevators stop between floors.
+
+Within hours, the problems spread. Your phone may still have battery, but the network might not. Many cell towers run on backup batteries or generators, and when those run out, the signal disappears.
+
+Gas stations can't pump fuel, because the pumps are electric. Card payments stop. Cash becomes king.
+
+Water is next. Treatment plants and pumping stations need power to push water to your tap. Some have generators. Some don't. In tall buildings, the upper floors often lose water first.
+
+Your fridge keeps food safe for about four hours if you keep the door closed. A full freezer, about two days.
+
+Hospitals switch to generators, but those need fuel deliveries. And fuel trucks need gas stations that work.
+
+A grid failure isn't one problem. It's every problem, all at once.
+
+==================== REKAMAN 2 (463 kata) ====================
+
+Now, what if it isn't a storm or a tree?
+
+December twenty-third, 2015. Western Ukraine. In a power company's control room, an operator watches his mouse cursor move across the screen. He isn't touching it. Someone far away is controlling his computer.
+
+One by one, the hackers click on circuit breakers and open them. Substations switch off. About two hundred and thirty thousand people lose power in the middle of winter.
+
+Then the attackers go further. They wipe computers, break the devices that let operators control substations remotely, and flood the customer phone lines so people can't even report the outage.
+
+Workers had to drive out to substations and switch the power back on by hand. Most power returned within about six hours.
+
+It was the first publicly confirmed cyberattack to cause a blackout. And it had been planned for months. The hackers had been inside the network long before that day, quietly watching.
+
+Not every attack goes straight for the power lines.
+
+May 2021. The Colonial Pipeline carries fuel through about eight thousand eight hundred kilometers of pipe, from Texas to New York. It supplies roughly forty-five percent of the fuel used on the US East Coast.
+
+Hackers got into the company's network with a single stolen password. It belonged to an old remote-access account that didn't use a second security check.
+
+They locked the company's business computers with ransomware and demanded money. The hackers never touched the pipeline controls. But the company shut the whole pipeline down anyway, to be safe.
+
+For about five days, fuel stopped flowing. Panic buying spread. Thousands of gas stations ran dry.
+
+The company paid a ransom of about four point four million dollars in bitcoin. The FBI later recovered most of the bitcoin.
+
+One password. A whole coast short of fuel. And the power grid runs on the same kind of computer networks.
+
+Some attacks don't need a computer at all.
+
+April 2013, California. Just after midnight, someone cuts fiber-optic cables near the Metcalf substation. Then gunmen open fire on its transformers. In about nineteen minutes, seventeen transformers are damaged. Oil leaks out and they overheat.
+
+Yet the lights in Silicon Valley stay on. Engineers reroute power through other lines, and nearby plants make up the difference. The shooters were never caught.
+
+December 2022, North Carolina. Gunfire hits two substations in Moore County. This time, about forty-five thousand customers lose power, some for around four days.
+
+Why do substations matter so much? Because of one machine: the large power transformer.
+
+The biggest can weigh hundreds of tons. Many are custom-built for one location, and getting a new one can take years. You can't pick one up at a store.
+
+That's why engineers worry more about losing a few transformers than about losing almost anything else.
+
+==================== REKAMAN 3 (475 kata) ====================
+
+Here's what worries security experts most.
+
+In 2024, US agencies including CISA, the NSA and the FBI warned that a hacking group backed by the Chinese government, nicknamed Volt Typhoon, had hidden inside the networks of American critical infrastructure. Energy. Water. Communications. Transportation.
+
+In some cases, they had been there for at least five years.
+
+They weren't stealing secrets. According to the warning, they were getting into position, so they could cause disruption later, possibly during a future conflict.
+
+And the US grid is huge and spread out. It's run by about three thousand utilities, from giant companies to small town co-ops, each with its own computers and its own level of security.
+
+Attackers don't need to break the strongest one. They only need to find the weakest.
+
+That's why, since the late two thousands, big US power companies have had to follow mandatory cybersecurity rules, with heavy fines for breaking them.
+
+So how do you restart a grid that is completely dark? It's harder than it sounds.
+
+Most big power plants need electricity to start. Their pumps, fans and controls run on power from the grid. But the grid is down.
+
+So engineers use special black start plants. Hydroelectric dams, or gas turbines with their own diesel generators, that can start from nothing.
+
+They power up one line at a time. Then they help start a bigger plant. Then they slowly reconnect neighborhoods, block by block, while keeping supply and demand balanced at every step.
+
+Connect too many homes at once, and the frequency drops, and the whole thing collapses again.
+
+After the 2003 blackout, this took from hours to several days. But if the damage is physical, like destroyed transformers, it can take far longer.
+
+That's why Texas operators cut power to millions in 2021. Days of planned outages were terrible. A total collapse could have meant months.
+
+So could the whole country go dark?
+
+Experts say a nationwide blackout is very unlikely. The grid is split into separate regions, so a failure in one usually can't spread to all of them.
+
+Protective relays act like ultra-fast guards. When something goes wrong, they disconnect equipment in a fraction of a second, so a fault stays small.
+
+After 2003, grid reliability rules became mandatory, including how close trees can grow to power lines. Utilities now run cyberattack drills, and keep spare transformers that can be shared in an emergency.
+
+But big outages still happen, mostly from storms. During the Texas freeze, two hundred and forty-six people died. Many from the cold. Some from carbon monoxide, when generators were run indoors.
+
+So keep water, a flashlight and a battery radio. Never run a generator inside.
+
+And next time you flip a switch, remember: behind that tiny click, a machine the size of a continent is balancing itself, every single second, to keep your lights on.
+

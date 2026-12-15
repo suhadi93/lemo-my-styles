@@ -1,0 +1,501 @@
+  0.35-  2.28 *Less than five minutes*
+  2.72-  3.70 That's how close Texas
+  3.70-  4.80 came to a blackout
+  4.80-  5.60 that could have lasted
+  5.60-  6.76 for *months*
+  7.32-  9.71 February 15, 2021
+ 10.05- 10.89 In the early hours
+ 10.89- 11.62 of the morning,
+ 11.62- 12.62 a winter storm has
+ 12.62- 14.53 frozen the entire state
+ 15.00- 15.67 Power plants are
+ 15.67- 17.22 failing one after another,
+ 17.22- 18.29 and the grid starts
+ 18.29- 19.31 to shake
+ 19.31- 20.57 Not the wires
+ 20.57- 21.71 The *frequency*
+ 22.04- 22.48 The heartbeat
+ 22.48- 22.89 of the grid
+ 22.89- 23.78 is supposed to stay
+ 23.78- 24.34 at 60
+ 24.34- 25.67 cycles per second
+ 25.98- 27.38 Now it is falling
+ 27.87- 28.47 Operators have
+ 28.47- 29.80 one choice left
+ 29.80- 30.48 They cut power
+ 30.48- 31.75 to millions of homes,
+ 31.75- 32.73 on purpose,
+ 32.73- 33.16 in the middle
+ 33.16- 34.45 of a freezing night
+ 35.38- 36.51 So what really happens
+ 36.51- 36.99 if the power
+ 36.99- 38.19 grid goes down?
+ 38.56- 39.82 What fails first?
+ 40.12- 40.98 Can hackers really
+ 40.98- 42.13 switch off a city?
+ 42.64- 43.44 And why is one
+ 43.44- 44.48 machine so hard
+ 44.48- 45.13 to replace
+ 45.13- 45.59 that it
+ 45.59- 46.80 can *take years*?
+ 47.42- 47.95 To find out,
+ 47.95- 48.60 we need to look
+ 48.60- 49.47 at the biggest machine
+ 49.47- 50.95 humans have ever built
+ 53.00- 53.70 Every time you flip
+ 53.70- 54.30 a switch,
+ 54.30- 54.80 you're connected
+ 54.80- 55.95 to a machine thousands
+ 55.95- 57.31 of kilometers wide
+ 57.70- 58.14 It starts
+ 58.14- 59.78 at power plants gas,
+ 59.78- 61.67 coal, nuclear, wind,
+ 61.67- 63.09 solar and hydro
+ 63.50- 64.62 Their electricity is pushed
+ 64.62- 65.32 up to very high
+ 65.32- 66.21 voltage so it
+ 66.21- 67.00 can travel far
+ 67.00- 68.38 on transmission lines
+ 68.88- 69.94 Then substations step
+ 69.94- 71.22 the voltage down,
+ 71.22- 72.33 and smaller lines carry
+ 72.33- 73.37 it to your street
+ 74.03- 74.91 The US and Canada
+ 74.91- 75.49 mainly run
+ 75.49- 77.07 on three big grids
+ 77.07- 78.03 one in the east,
+ 78.03- 78.99 one in the west,
+ 78.99- 79.60 and Texas
+ 79.60- 80.45 on its own
+ 81.00- 81.66 Here's the part most
+ 81.66- 83.28 people never think about
+ 83.28- 83.61 The grid
+ 83.61- 84.02 can store
+ 84.02- 85.38 *very little energy*
+ 85.71- 86.41 Electricity has
+ 86.41- 86.83 to be made
+ 86.83- 87.33 in the *same*
+ 87.33- 88.67 *moment* it's used
+ 89.27- 89.75 If demand
+ 89.75- 91.16 is bigger than supply,
+ 91.16- 92.69 the generators slow down,
+ 92.69- 93.63 and the *frequency* drops
+ 93.63- 94.30 below 60
+ 94.30- 95.54 cycles per second
+ 95.86- 96.67 Too far,
+ 96.67- 97.80 and power plants disconnect
+ 97.80- 99.72 themselves to avoid damage
+ 99.72-100.11 That makes
+100.11-101.68 supply even smaller
+102.28-102.75 So the grid
+102.75-103.61 is a balancing act
+103.61-104.90 that never stops
+105.30-105.52 And when
+105.52-106.72 the balance breaks,
+106.72-107.11 it can break
+107.11-108.31 very fast
+110.40-112.60 August 14, 2003
+112.90-113.63 A hot afternoon
+113.63-114.58 in Ohio
+114.93-115.72 Power lines heat
+115.72-116.41 up and sag
+116.41-117.64 under heavy load
+117.96-118.83 One by one,
+118.83-120.07 several high voltage lines
+120.07-121.05 sag into trees
+121.05-121.36 that should
+121.36-122.40 have been trimmed,
+122.40-123.39 and shut off
+123.90-124.74 That alone shouldn't
+124.74-126.02 be a disaster
+126.02-126.98 But inside the control
+126.98-127.27 room of
+127.27-128.52 the local utility,
+128.52-129.41 the alarm system has
+129.41-130.69 a *software bug*
+130.69-131.88 It freezes
+131.88-133.24 No alarms
+133.24-134.16 The operators don't
+134.16-135.89 realize anything is wrong
+135.89-136.89 As each line fails,
+136.89-137.65 its power shifts
+137.65-138.40 to the lines next
+138.40-139.22 to it
+139.22-139.82 They overload
+139.82-140.62 and trip too
+140.62-141.88 Like *dominoes*
+141.88-142.97 Then, in a matter
+142.97-143.96 of minutes,
+143.96-145.24 the failure races across
+145.24-146.53 the Northeast
+146.53-147.88 More than 250
+147.88-149.57 power plants shut down
+149.57-151.05 About 50 million people
+151.05-152.07 in eight US states
+152.07-152.79 and Ontario,
+152.79-154.42 Canada lose power
+154.80-155.08 New York
+155.08-156.49 City goes dark
+156.49-157.53 Subway trains stop
+157.53-158.60 in their tunnels
+158.60-159.40 Some areas got
+159.40-161.11 power back within hours
+161.11-162.65 Others waited days
+163.12-164.20 A tree,
+164.20-165.20 a bug,
+165.20-165.56 and a few
+165.56-166.63 missed warnings
+168.60-169.58 So imagine the lights
+169.58-170.32 go out across
+170.32-172.00 a whole region
+172.00-173.57 What actually happens next?
+173.91-174.75 In the first seconds,
+174.75-175.84 it's just dark
+175.84-177.15 Traffic lights fail
+177.15-177.79 Some elevators
+177.79-179.14 stop between floors
+179.55-180.55 Within hours,
+180.55-181.87 the problems spread
+182.28-182.81 Your phone may
+182.81-183.55 still have battery,
+183.55-184.29 but the network
+184.29-185.13 might not
+185.51-186.49 Many cell towers run
+186.49-187.42 on backup batteries
+187.42-188.45 or generators,
+188.45-188.78 and when
+188.78-189.61 those run out,
+189.61-191.04 the signal disappears
+191.46-192.16 Gas stations
+192.16-193.31 can't pump fuel,
+193.31-193.88 because the pumps
+193.88-195.14 are electric
+195.14-196.52 Card payments stop
+196.52-197.95 Cash becomes king
+198.28-199.76 Water is next
+199.76-200.84 Treatment plants and pumping
+200.84-201.74 stations need power
+201.74-202.35 to push water
+202.35-203.64 to your tap
+203.64-204.90 Some have generators
+204.90-205.66 Some don't
+206.06-206.91 In tall buildings,
+206.91-207.59 the upper floors
+207.59-209.44 often lose water first
+209.44-210.38 Your fridge keeps food
+210.38-211.34 safe for about *four*
+211.34-212.07 *hours* if you keep
+212.07-213.22 the door closed
+213.22-214.16 A full freezer,
+214.16-215.31 about *two days*
+215.69-217.54 Hospitals switch to generators,
+217.54-217.98 but those
+217.98-219.42 need fuel deliveries
+219.42-220.22 And fuel trucks need
+220.22-222.08 gas stations that work
+222.08-222.75 A grid failure
+222.75-224.28 isn't one problem
+224.28-225.50 It's every problem,
+225.50-226.59 *all at once*
+228.54-228.82 Now,
+228.82-229.55 what if it isn't
+229.55-230.11 a storm
+230.11-231.15 or a tree?
+231.61-233.69 December 23, 2015
+233.69-234.93 Western Ukraine
+235.33-235.76 In a power
+235.76-236.85 company's control room,
+236.85-238.20 an operator watches his
+238.20-239.52 *mouse cursor* move across
+239.52-240.51 the screen
+240.51-241.92 He *isn't touching it*
+241.92-242.94 Someone far away
+242.94-244.58 is controlling his computer
+245.02-245.73 One by one,
+245.73-246.39 the hackers click
+246.39-247.17 on circuit breakers
+247.17-248.32 and open them
+248.32-250.07 Substations switch off
+250.07-252.33 About 230,000 people lose
+252.33-253.20 power in the middle
+253.20-253.99 of winter
+254.42-255.17 Then the attackers
+255.17-256.14 go further
+256.14-257.24 They wipe computers,
+257.24-258.27 break the devices
+258.27-259.16 that let operators
+259.16-260.89 control substations remotely,
+260.89-262.23 and flood the customer
+262.23-263.48 phone lines so people
+263.48-264.30 can't even report
+264.30-265.23 the outage
+265.85-266.73 Workers had to drive
+266.73-267.69 out to substations
+267.69-268.53 and switch the power
+268.53-269.85 back on *by hand*
+270.18-271.10 Most power returned
+271.10-272.63 within about six hours
+273.38-274.16 It was the first
+274.16-275.83 publicly confirmed cyberattack
+275.83-277.15 to cause a blackout
+277.52-277.93 And it had
+277.93-279.40 been planned for *months*
+279.92-280.60 The hackers had been
+280.60-281.66 inside the network
+281.66-283.09 long before that day,
+283.09-284.27 quietly watching
+286.62-287.53 Not every attack goes
+287.53-287.87 straight for
+287.87-289.00 the power lines
+289.71-290.90 May 2021
+290.90-292.77 The Colonial Pipeline
+293.22-294.42 carries fuel through about
+294.42-296.61 8,800 kilometers of pipe,
+296.61-297.23 from Texas
+297.23-298.47 to New York
+298.47-300.29 It supplies roughly 45%
+300.29-301.08 of the fuel used
+301.08-301.62 on the US
+301.62-302.61 East Coast
+303.32-303.81 Hackers got
+303.81-304.90 into the company's network
+304.90-305.68 with a *single*
+305.68-307.41 *stolen password*
+307.41-307.81 It belonged
+307.81-308.63 to an old remote
+308.63-309.93 access account that didn't
+309.93-310.56 use a second
+310.56-311.68 security check
+312.27-313.21 They locked the company's
+313.21-314.77 business computers with *ransomware*
+314.77-316.12 and demanded money
+316.52-317.43 The hackers never touched
+317.43-318.94 the pipeline controls
+318.94-319.73 But the company shut
+319.73-319.98 the whole
+319.98-321.08 pipeline down anyway,
+321.08-322.02 to be safe
+322.63-323.73 For about five days,
+323.73-325.55 fuel stopped flowing
+325.55-327.12 Panic buying spread
+327.12-327.91 Thousands of gas
+327.91-329.29 stations *ran dry*
+329.89-330.53 The company paid
+330.53-331.02 a ransom
+331.02-333.02 of about $4.4 million
+333.02-334.30 in bitcoin
+334.30-335.44 The FBI later recovered
+335.44-336.60 most of the bitcoin
+337.47-338.63 One password
+338.94-340.04 A whole coast short
+340.04-340.84 of fuel
+341.28-341.93 And the power grid
+341.93-342.82 runs on the same
+342.82-344.41 kind of computer networks
+346.62-347.47 Some attacks don't need
+347.47-348.68 a computer at all
+349.41-351.87 April 2013, California
+351.87-353.15 Just after midnight,
+353.52-354.74 someone cuts fiber optic
+354.74-355.30 cables near
+355.30-356.89 the Metcalf substation
+357.24-358.73 Then gunmen open fire
+358.73-360.05 on its transformers
+360.69-362.16 In about nineteen minutes,
+362.16-364.52 *seventeen transformers* are damaged
+364.52-365.15 Oil leaks out
+365.15-366.12 and they overheat
+366.81-367.39 Yet the lights
+367.39-368.00 in Silicon
+368.00-369.46 Valley stay on
+369.46-370.60 Engineers reroute power
+370.60-371.37 through other lines,
+371.37-372.35 and nearby plants make
+372.35-373.37 up the difference
+373.84-374.23 The shooters
+374.23-375.25 were *never caught*
+375.83-377.84 December 2022,
+377.84-378.93 North Carolina
+379.41-381.01 Gunfire hits two substations
+381.01-382.18 in Moore County
+382.18-382.88 This time,
+382.88-384.12 about 45,000
+384.12-385.82 customers lose power,
+385.82-386.77 some for around
+386.77-387.88 four days
+388.60-390.18 Why do substations matter
+390.18-391.37 so much?
+391.74-393.39 Because of one machine
+393.39-395.50 the *large power transformer*
+396.37-396.96 The biggest
+396.96-397.81 can weigh hundreds
+397.81-398.73 of tons
+398.73-399.74 Many are custom built
+399.74-400.73 for one location,
+400.73-401.88 and getting a new
+401.88-403.30 one can *take years*
+403.30-403.91 You can't pick one
+403.91-405.03 up at a store
+405.63-406.95 That's why engineers worry
+406.95-407.78 more about losing
+407.78-409.19 a few transformers
+409.19-409.79 than about losing
+409.79-411.30 almost anything else
+413.38-414.23 Here's what worries
+414.23-416.00 security experts most
+416.31-417.40 In 2024,
+417.40-419.50 US agencies including CISA,
+419.50-420.30 the NSA
+420.30-421.67 and the FBI
+421.67-422.60 warned that a hacking
+422.60-423.18 group backed
+423.18-424.48 by the Chinese government,
+424.48-426.33 nicknamed *Volt Typhoon*,
+426.33-427.28 had hidden inside
+427.28-427.83 the networks
+427.83-430.08 of American critical infrastructure
+430.61-431.15 Energy
+431.15-431.86 Water
+431.86-432.87 Communications
+432.87-434.21 Transportation
+434.21-435.18 In some cases,
+435.18-435.84 they had been there
+435.84-436.34 for at least
+436.34-437.54 *five years*
+438.29-440.00 They weren't stealing secrets
+440.00-441.03 According to the warning,
+441.03-441.66 they were getting
+441.66-442.75 into position,
+442.75-443.22 so they could
+443.22-444.73 cause disruption later,
+444.73-445.52 possibly during
+445.52-446.84 a future conflict
+447.28-448.09 And the US grid
+448.09-448.73 is huge
+448.73-449.98 and spread out
+449.98-450.44 It's run
+450.44-452.36 by about 3,000 utilities,
+452.36-453.68 from giant companies
+453.68-455.36 to small town co-ops,
+455.36-456.19 each with its own
+456.19-457.35 computers and its own
+457.35-458.63 level of security
+459.03-459.98 Attackers don't need
+459.98-460.29 to break
+460.29-461.62 the strongest one
+461.62-462.21 They only need
+462.21-463.52 to find *the weakest*
+464.13-464.81 That's why,
+464.81-465.44 since the late
+465.44-466.36 two thousands,
+466.36-467.83 big US power companies
+467.83-468.17 have had
+468.17-468.55 to follow
+468.55-470.73 mandatory cybersecurity rules,
+470.73-471.55 with heavy fines
+471.55-472.64 for breaking them
+474.83-475.71 So how do you
+475.71-476.44 restart a grid
+476.44-478.30 that is completely dark?
+478.30-478.94 It's harder than
+478.94-479.92 it sounds
+480.54-481.84 Most big power plants
+481.84-483.71 need electricity to start
+483.71-484.46 Their pumps,
+484.46-486.05 fans and controls run
+486.05-486.53 on power
+486.53-487.54 from the grid
+487.54-488.00 But the grid
+488.00-488.94 is down
+489.37-490.41 So engineers use
+490.41-492.42 special *black start* plants
+492.42-493.57 Hydroelectric dams,
+493.57-494.52 or gas turbines
+494.52-494.84 with their
+494.84-496.17 own diesel generators,
+496.17-496.72 that can start
+496.72-497.73 from nothing
+498.23-499.00 They power up one
+499.00-500.45 line at a time
+500.45-501.48 Then they help start
+501.48-502.75 a bigger plant
+502.75-503.09 Then they
+503.09-504.66 slowly reconnect neighborhoods,
+504.66-506.03 block by block,
+506.03-507.00 while keeping supply
+507.00-507.94 and demand balanced
+507.94-509.28 at every step
+509.28-510.26 Connect too many homes
+510.26-510.86 at once,
+510.86-512.61 and the *frequency* drops,
+512.61-513.11 and the whole
+513.11-514.72 thing *collapses again*
+515.17-516.84 After the 2003 blackout,
+516.84-518.29 this took from hours
+518.29-519.79 to several days
+519.79-520.15 But if
+520.15-521.38 the damage is physical,
+521.38-523.37 like destroyed transformers,
+523.37-523.94 it can take
+523.94-525.18 far longer
+525.57-526.93 That's why Texas operators
+526.93-527.46 cut power
+527.46-529.71 to millions in 2021
+529.71-530.59 Days of planned
+530.59-532.12 outages were terrible
+532.12-532.97 A total collapse
+532.97-534.26 could have meant *months*
+536.11-536.54 So could
+536.54-536.93 the whole
+536.93-538.26 country go dark?
+538.59-540.03 Experts say a nationwide
+540.03-542.01 blackout is *very unlikely*
+542.01-542.89 The grid is split
+542.89-544.04 into separate regions,
+544.04-544.81 so a failure
+544.81-546.05 in one usually can't
+546.05-546.66 spread to all
+546.66-547.54 of them
+547.54-549.00 Protective relays act like
+549.00-550.39 ultra fast guards
+550.39-551.37 When something goes wrong,
+551.37-552.46 they disconnect equipment
+552.46-553.07 in a *fraction*
+553.07-553.78 *of a second*,
+553.78-554.46 so a fault
+554.46-555.57 stays small
+555.90-556.99 After 2003,
+556.99-557.98 grid reliability
+557.98-559.55 rules became mandatory,
+559.55-560.78 including how close trees
+560.78-561.15 can grow
+561.15-562.34 to power lines
+562.34-563.10 Utilities now
+563.10-564.58 run cyberattack drills,
+564.58-566.07 and keep spare transformers
+566.07-566.72 that can be shared
+566.72-567.85 in an emergency
+568.23-568.74 But big
+568.74-570.05 outages still happen,
+570.05-571.65 mostly from storms
+571.65-572.76 During the Texas freeze,
+572.76-575.12 246 people died
+575.12-576.39 Many from the cold
+576.39-577.91 Some from *carbon monoxide*,
+577.91-578.64 when generators
+578.64-579.99 were run indoors
+580.29-581.28 So keep water,
+581.28-582.24 a flashlight
+582.24-583.71 and a battery radio
+583.71-584.37 Never run
+584.37-585.77 a generator inside
+586.15-586.76 And next time
+586.76-587.74 you flip a switch,
+587.74-588.62 remember
+588.62-590.37 behind that tiny click,
+590.37-591.38 a machine the size
+591.38-592.26 of a continent
+592.26-593.57 is balancing itself,
+593.57-595.20 *every single second*,
+595.20-595.49 to keep
+595.49-596.42 your lights on

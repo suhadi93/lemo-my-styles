@@ -1,0 +1,664 @@
+1
+00:00:00,400 --> 00:00:02,279
+Less than five minutes.
+
+2
+00:00:02,770 --> 00:00:06,759
+That's how close Texas came to a blackout that could have lasted for months.
+
+3
+00:00:07,370 --> 00:00:09,710
+February fifteenth, 2021.
+
+4
+00:00:10,099 --> 00:00:14,530
+In the early hours of the morning, a winter storm has frozen the entire state.
+
+5
+00:00:15,050 --> 00:00:19,179
+Power plants are failing one after another, and the grid starts to shake.
+
+6
+00:00:19,359 --> 00:00:20,570
+Not the wires.
+
+7
+00:00:20,620 --> 00:00:21,710
+The frequency.
+
+8
+00:00:22,089 --> 00:00:25,670
+The heartbeat of the grid is supposed to stay at sixty cycles per second.
+
+9
+00:00:26,030 --> 00:00:27,379
+Now it is falling.
+
+10
+00:00:27,920 --> 00:00:29,699
+Operators have one choice left.
+
+11
+00:00:29,850 --> 00:00:34,449
+They cut power to millions of homes, on purpose, in the middle of a freezing night.
+
+12
+00:00:35,429 --> 00:00:38,189
+So what really happens if the power grid goes down?
+
+13
+00:00:38,609 --> 00:00:39,820
+What fails first?
+
+14
+00:00:40,170 --> 00:00:42,129
+Can hackers really switch off a city?
+
+15
+00:00:42,689 --> 00:00:46,799
+And why is one machine so hard to replace that it can take years?
+
+16
+00:00:47,469 --> 00:00:50,949
+To find out, we need to look at the biggest machine humans have ever built.
+
+17
+00:00:53,049 --> 00:00:57,309
+Every time you flip a switch, you're connected to a machine thousands of kilometers wide.
+
+18
+00:00:57,750 --> 00:01:03,089
+It starts at power plants: gas, coal, nuclear, wind, solar and hydro.
+
+19
+00:01:03,549 --> 00:01:08,379
+Their electricity is pushed up to very high voltage so it can travel far on transmission lines.
+
+20
+00:01:08,930 --> 00:01:13,369
+Then substations step the voltage down, and smaller lines carry it to your street.
+
+21
+00:01:14,079 --> 00:01:20,450
+The US and Canada mainly run on three big grids: one in the east, one in the west, and Texas on its own.
+
+22
+00:01:21,049 --> 00:01:23,149
+Here's the part most people never think about.
+
+23
+00:01:23,329 --> 00:01:25,379
+The grid can store very little energy.
+
+24
+00:01:25,760 --> 00:01:28,670
+Electricity has to be made in the same moment it's used.
+
+25
+00:01:29,319 --> 00:01:35,539
+If demand is bigger than supply, the generators slow down, and the frequency drops below sixty cycles per second.
+
+26
+00:01:35,909 --> 00:01:39,509
+Too far, and power plants disconnect themselves to avoid damage.
+
+27
+00:01:39,769 --> 00:01:41,679
+That makes supply even smaller.
+
+28
+00:01:42,329 --> 00:01:44,899
+So the grid is a balancing act that never stops.
+
+29
+00:01:45,349 --> 00:01:48,310
+And when the balance breaks, it can break very fast.
+
+30
+00:01:50,450 --> 00:01:52,599
+August fourteenth, 2003.
+
+31
+00:01:52,950 --> 00:01:54,579
+A hot afternoon in Ohio.
+
+32
+00:01:54,980 --> 00:01:57,640
+Power lines heat up and sag under heavy load.
+
+33
+00:01:58,010 --> 00:02:03,390
+One by one, several high-voltage lines sag into trees that should have been trimmed, and shut off.
+
+34
+00:02:03,950 --> 00:02:05,859
+That alone shouldn't be a disaster.
+
+35
+00:02:06,069 --> 00:02:10,600
+But inside the control room of the local utility, the alarm system has a software bug.
+
+36
+00:02:10,740 --> 00:02:11,810
+It freezes.
+
+37
+00:02:11,930 --> 00:02:13,060
+No alarms.
+
+38
+00:02:13,289 --> 00:02:15,880
+The operators don't realize anything is wrong.
+
+39
+00:02:15,939 --> 00:02:19,080
+As each line fails, its power shifts to the lines next to it.
+
+40
+00:02:19,270 --> 00:02:20,619
+They overload and trip too.
+
+41
+00:02:20,669 --> 00:02:21,730
+Like dominoes.
+
+42
+00:02:21,930 --> 00:02:26,280
+Then, in a matter of minutes, the failure races across the Northeast.
+
+43
+00:02:26,580 --> 00:02:29,500
+More than two hundred and fifty power plants shut down.
+
+44
+00:02:29,620 --> 00:02:34,420
+About fifty million people in eight US states and Ontario, Canada lose power.
+
+45
+00:02:34,849 --> 00:02:36,260
+New York City goes dark.
+
+46
+00:02:36,539 --> 00:02:38,550
+Subway trains stop in their tunnels.
+
+47
+00:02:38,650 --> 00:02:40,920
+Some areas got power back within hours.
+
+48
+00:02:41,159 --> 00:02:42,650
+Others waited days.
+
+49
+00:02:43,169 --> 00:02:46,630
+A tree, a bug, and a few missed warnings.
+
+50
+00:02:48,650 --> 00:02:51,740
+So imagine the lights go out across a whole region.
+
+51
+00:02:52,050 --> 00:02:53,570
+What actually happens next?
+
+52
+00:02:53,960 --> 00:02:55,770
+In the first seconds, it's just dark.
+
+53
+00:02:55,889 --> 00:02:57,110
+Traffic lights fail.
+
+54
+00:02:57,199 --> 00:02:59,140
+Some elevators stop between floors.
+
+55
+00:02:59,599 --> 00:03:01,870
+Within hours, the problems spread.
+
+56
+00:03:02,330 --> 00:03:05,130
+Your phone may still have battery, but the network might not.
+
+57
+00:03:05,560 --> 00:03:11,040
+Many cell towers run on backup batteries or generators, and when those run out, the signal disappears.
+
+58
+00:03:11,509 --> 00:03:14,850
+Gas stations can't pump fuel, because the pumps are electric.
+
+59
+00:03:15,189 --> 00:03:16,460
+Card payments stop.
+
+60
+00:03:16,569 --> 00:03:17,950
+Cash becomes king.
+
+61
+00:03:18,330 --> 00:03:19,590
+Water is next.
+
+62
+00:03:19,810 --> 00:03:23,390
+Treatment plants and pumping stations need power to push water to your tap.
+
+63
+00:03:23,689 --> 00:03:24,899
+Some have generators.
+
+64
+00:03:24,949 --> 00:03:25,660
+Some don't.
+
+65
+00:03:26,110 --> 00:03:29,189
+In tall buildings, the upper floors often lose water first.
+
+66
+00:03:29,490 --> 00:03:33,160
+Your fridge keeps food safe for about four hours if you keep the door closed.
+
+67
+00:03:33,270 --> 00:03:35,310
+A full freezer, about two days.
+
+68
+00:03:35,740 --> 00:03:39,390
+Hospitals switch to generators, but those need fuel deliveries.
+
+69
+00:03:39,469 --> 00:03:41,810
+And fuel trucks need gas stations that work.
+
+70
+00:03:42,129 --> 00:03:44,230
+A grid failure isn't one problem.
+
+71
+00:03:44,330 --> 00:03:46,590
+It's every problem, all at once.
+
+72
+00:03:48,590 --> 00:03:51,150
+Now, what if it isn't a storm or a tree?
+
+73
+00:03:51,659 --> 00:03:53,689
+December twenty-third, 2015.
+
+74
+00:03:53,740 --> 00:03:54,930
+Western Ukraine.
+
+75
+00:03:55,379 --> 00:04:00,420
+In a power company's control room, an operator watches his mouse cursor move across the screen.
+
+76
+00:04:00,560 --> 00:04:01,800
+He isn't touching it.
+
+77
+00:04:01,969 --> 00:04:04,580
+Someone far away is controlling his computer.
+
+78
+00:04:05,069 --> 00:04:08,080
+One by one, the hackers click on circuit breakers and open them.
+
+79
+00:04:08,370 --> 00:04:09,840
+Substations switch off.
+
+80
+00:04:10,120 --> 00:04:13,990
+About two hundred and thirty thousand people lose power in the middle of winter.
+
+81
+00:04:14,469 --> 00:04:16,089
+Then the attackers go further.
+
+82
+00:04:16,189 --> 00:04:25,230
+They wipe computers, break the devices that let operators control substations remotely, and flood the customer phone lines so people can't even report the outage.
+
+83
+00:04:25,899 --> 00:04:29,850
+Workers had to drive out to substations and switch the power back on by hand.
+
+84
+00:04:30,230 --> 00:04:32,629
+Most power returned within about six hours.
+
+85
+00:04:33,430 --> 00:04:37,150
+It was the first publicly confirmed cyberattack to cause a blackout.
+
+86
+00:04:37,569 --> 00:04:39,400
+And it had been planned for months.
+
+87
+00:04:39,970 --> 00:04:44,270
+The hackers had been inside the network long before that day, quietly watching.
+
+88
+00:04:46,670 --> 00:04:49,000
+Not every attack goes straight for the power lines.
+
+89
+00:04:49,759 --> 00:04:50,899
+May 2021.
+
+90
+00:04:50,949 --> 00:04:58,259
+The Colonial Pipeline carries fuel through about eight thousand eight hundred kilometers of pipe, from Texas to New York.
+
+91
+00:04:58,519 --> 00:05:02,610
+It supplies roughly forty-five percent of the fuel used on the US East Coast.
+
+92
+00:05:03,370 --> 00:05:07,129
+Hackers got into the company's network with a single stolen password.
+
+93
+00:05:07,459 --> 00:05:11,680
+It belonged to an old remote-access account that didn't use a second security check.
+
+94
+00:05:12,319 --> 00:05:16,120
+They locked the company's business computers with ransomware and demanded money.
+
+95
+00:05:16,569 --> 00:05:18,870
+The hackers never touched the pipeline controls.
+
+96
+00:05:18,990 --> 00:05:22,020
+But the company shut the whole pipeline down anyway, to be safe.
+
+97
+00:05:22,680 --> 00:05:25,319
+For about five days, fuel stopped flowing.
+
+98
+00:05:25,600 --> 00:05:26,980
+Panic buying spread.
+
+99
+00:05:27,170 --> 00:05:29,290
+Thousands of gas stations ran dry.
+
+100
+00:05:29,939 --> 00:05:34,020
+The company paid a ransom of about four point four million dollars in bitcoin.
+
+101
+00:05:34,350 --> 00:05:36,600
+The FBI later recovered most of the bitcoin.
+
+102
+00:05:37,519 --> 00:05:38,629
+One password.
+
+103
+00:05:38,990 --> 00:05:40,840
+A whole coast short of fuel.
+
+104
+00:05:41,329 --> 00:05:44,410
+And the power grid runs on the same kind of computer networks.
+
+105
+00:05:46,670 --> 00:05:48,680
+Some attacks don't need a computer at all.
+
+106
+00:05:49,459 --> 00:05:51,670
+April 2013, California.
+
+107
+00:05:51,920 --> 00:05:56,889
+Just after midnight, someone cuts fiber-optic cables near the Metcalf substation.
+
+108
+00:05:57,290 --> 00:06:00,050
+Then gunmen open fire on its transformers.
+
+109
+00:06:00,740 --> 00:06:04,270
+In about nineteen minutes, seventeen transformers are damaged.
+
+110
+00:06:04,569 --> 00:06:06,120
+Oil leaks out and they overheat.
+
+111
+00:06:06,860 --> 00:06:09,220
+Yet the lights in Silicon Valley stay on.
+
+112
+00:06:09,509 --> 00:06:13,370
+Engineers reroute power through other lines, and nearby plants make up the difference.
+
+113
+00:06:13,889 --> 00:06:15,250
+The shooters were never caught.
+
+114
+00:06:15,879 --> 00:06:18,930
+December 2022, North Carolina.
+
+115
+00:06:19,459 --> 00:06:22,040
+Gunfire hits two substations in Moore County.
+
+116
+00:06:22,230 --> 00:06:27,879
+This time, about forty-five thousand customers lose power, some for around four days.
+
+117
+00:06:28,649 --> 00:06:31,370
+Why do substations matter so much?
+
+118
+00:06:31,790 --> 00:06:35,500
+Because of one machine: the large power transformer.
+
+119
+00:06:36,420 --> 00:06:38,729
+The biggest can weigh hundreds of tons.
+
+120
+00:06:38,779 --> 00:06:43,300
+Many are custom-built for one location, and getting a new one can take years.
+
+121
+00:06:43,350 --> 00:06:45,030
+You can't pick one up at a store.
+
+122
+00:06:45,680 --> 00:06:51,300
+That's why engineers worry more about losing a few transformers than about losing almost anything else.
+
+123
+00:06:53,430 --> 00:06:56,000
+Here's what worries security experts most.
+
+124
+00:06:56,360 --> 00:07:10,079
+In 2024, US agencies including CISA, the NSA and the FBI warned that a hacking group backed by the Chinese government, nicknamed Volt Typhoon, had hidden inside the networks of American critical infrastructure.
+
+125
+00:07:10,660 --> 00:07:11,149
+Energy.
+
+126
+00:07:11,199 --> 00:07:11,860
+Water.
+
+127
+00:07:11,910 --> 00:07:12,870
+Communications.
+
+128
+00:07:12,920 --> 00:07:14,150
+Transportation.
+
+129
+00:07:14,259 --> 00:07:17,540
+In some cases, they had been there for at least five years.
+
+130
+00:07:18,339 --> 00:07:19,960
+They weren't stealing secrets.
+
+131
+00:07:20,050 --> 00:07:26,840
+According to the warning, they were getting into position, so they could cause disruption later, possibly during a future conflict.
+
+132
+00:07:27,329 --> 00:07:29,960
+And the US grid is huge and spread out.
+
+133
+00:07:30,029 --> 00:07:38,629
+It's run by about three thousand utilities, from giant companies to small town co-ops, each with its own computers and its own level of security.
+
+134
+00:07:39,079 --> 00:07:41,540
+Attackers don't need to break the strongest one.
+
+135
+00:07:41,670 --> 00:07:43,520
+They only need to find the weakest.
+
+136
+00:07:44,180 --> 00:07:52,639
+That's why, since the late two thousands, big US power companies have had to follow mandatory cybersecurity rules, with heavy fines for breaking them.
+
+137
+00:07:54,879 --> 00:07:58,009
+So how do you restart a grid that is completely dark?
+
+138
+00:07:58,350 --> 00:07:59,920
+It's harder than it sounds.
+
+139
+00:08:00,589 --> 00:08:03,629
+Most big power plants need electricity to start.
+
+140
+00:08:03,759 --> 00:08:07,490
+Their pumps, fans and controls run on power from the grid.
+
+141
+00:08:07,589 --> 00:08:08,939
+But the grid is down.
+
+142
+00:08:09,420 --> 00:08:12,220
+So engineers use special black start plants.
+
+143
+00:08:12,470 --> 00:08:17,730
+Hydroelectric dams, or gas turbines with their own diesel generators, that can start from nothing.
+
+144
+00:08:18,279 --> 00:08:20,360
+They power up one line at a time.
+
+145
+00:08:20,500 --> 00:08:22,569
+Then they help start a bigger plant.
+
+146
+00:08:22,800 --> 00:08:29,110
+Then they slowly reconnect neighborhoods, block by block, while keeping supply and demand balanced at every step.
+
+147
+00:08:29,329 --> 00:08:34,719
+Connect too many homes at once, and the frequency drops, and the whole thing collapses again.
+
+148
+00:08:35,220 --> 00:08:39,729
+After the 2003 blackout, this took from hours to several days.
+
+149
+00:08:39,840 --> 00:08:45,179
+But if the damage is physical, like destroyed transformers, it can take far longer.
+
+150
+00:08:45,620 --> 00:08:49,569
+That's why Texas operators cut power to millions in 2021.
+
+151
+00:08:49,759 --> 00:08:52,120
+Days of planned outages were terrible.
+
+152
+00:08:52,169 --> 00:08:54,259
+A total collapse could have meant months.
+
+153
+00:08:56,159 --> 00:08:58,259
+So could the whole country go dark?
+
+154
+00:08:58,639 --> 00:09:01,909
+Experts say a nationwide blackout is very unlikely.
+
+155
+00:09:02,059 --> 00:09:07,279
+The grid is split into separate regions, so a failure in one usually can't spread to all of them.
+
+156
+00:09:07,590 --> 00:09:10,389
+Protective relays act like ultra-fast guards.
+
+157
+00:09:10,440 --> 00:09:15,569
+When something goes wrong, they disconnect equipment in a fraction of a second, so a fault stays small.
+
+158
+00:09:15,950 --> 00:09:22,219
+After 2003, grid reliability rules became mandatory, including how close trees can grow to power lines.
+
+159
+00:09:22,389 --> 00:09:27,849
+Utilities now run cyberattack drills, and keep spare transformers that can be shared in an emergency.
+
+160
+00:09:28,279 --> 00:09:31,519
+But big outages still happen, mostly from storms.
+
+161
+00:09:31,700 --> 00:09:35,120
+During the Texas freeze, two hundred and forty-six people died.
+
+162
+00:09:35,169 --> 00:09:36,389
+Many from the cold.
+
+163
+00:09:36,440 --> 00:09:39,990
+Some from carbon monoxide, when generators were run indoors.
+
+164
+00:09:40,340 --> 00:09:43,569
+So keep water, a flashlight and a battery radio.
+
+165
+00:09:43,759 --> 00:09:45,769
+Never run a generator inside.
+
+166
+00:09:46,200 --> 00:09:56,620
+And next time you flip a switch, remember: behind that tiny click, a machine the size of a continent is balancing itself, every single second, to keep your lights on.
+
