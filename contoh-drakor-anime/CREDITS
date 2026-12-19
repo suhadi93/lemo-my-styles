@@ -1,0 +1,14 @@
+Hujan di Lantai 27 · Eps 1 (sample) — credits for third-party material
+
+Fonts
+- Barlow Semi Condensed (SemiBold, Bold) — Jeremy Tribby — SIL Open Font License 1.1 — github.com/google/fonts (fonts/OFL-Barlow.txt)
+- Kanit (ExtraBold Italic, Black Italic) — Cadson Demak — SIL Open Font License 1.1 — github.com/google/fonts (fonts/OFL-Kanit.txt)
+
+Code
+- Drawing engine adapted from the Lemo-Opuscar library's 80s Cel Anime style (cel.js, post.js, fx.js, head.js) — see that library's licence.
+
+Music and sound
+- Original score and all sound effects synthesised in code (mix.py); no samples, no recordings.
+
+Voice
+- None in this version (subtitles only).
